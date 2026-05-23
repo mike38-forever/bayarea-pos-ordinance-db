@@ -1,0 +1,1165 @@
+{
+  "last_pass": "2026-05-23T22:42:30+00:00",
+  "probes": {
+    "https://alamedalafco.org/special-districts/": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://alamedalafco.org/special-districts/",
+      "last_modified": null,
+      "url": "https://alamedalafco.org/special-districts/"
+    },
+    "https://berkeley.municipal.codes": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://berkeley.municipal.codes/",
+      "last_modified": null,
+      "url": "https://berkeley.municipal.codes"
+    },
+    "https://berkeley.municipal.codes/BMC/17.24.130": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://berkeley.municipal.codes/BMC/17.24.130",
+      "last_modified": null,
+      "url": "https://berkeley.municipal.codes/BMC/17.24.130"
+    },
+    "https://berkeley.municipal.codes/BMC/7.52.040": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://berkeley.municipal.codes/BMC/7.52.040",
+      "last_modified": null,
+      "url": "https://berkeley.municipal.codes/BMC/7.52.040"
+    },
+    "https://berkeleyca.gov/construction-development/building-energy-saving-ordinance-beso": {
+      "code": 404,
+      "content_length": "139407",
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": "\"1779576003\"",
+      "final_url": "https://berkeleyca.gov/construction-development/building-energy-saving-ordinance-beso",
+      "last_modified": "Sat, 23 May 2026 22:40:03 GMT",
+      "url": "https://berkeleyca.gov/construction-development/building-energy-saving-ordinance-beso"
+    },
+    "https://cao-94612.s3.amazonaws.com/documents/2018-Real-Estate-Transfer-Tax-Tiered-Rates-Measure.pdf": {
+      "code": 200,
+      "content_length": "176572",
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": "\"cc042e83133b954d5f7859647f456ec3\"",
+      "final_url": "https://cao-94612.s3.amazonaws.com/documents/2018-Real-Estate-Transfer-Tax-Tiered-Rates-Measure.pdf",
+      "last_modified": "Mon, 23 Sep 2019 20:41:32 GMT",
+      "url": "https://cao-94612.s3.amazonaws.com/documents/2018-Real-Estate-Transfer-Tax-Tiered-Rates-Measure.pdf"
+    },
+    "https://codelibrary.amlegal.com": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://codelibrary.amlegal.com/",
+      "last_modified": null,
+      "url": "https://codelibrary.amlegal.com"
+    },
+    "https://codelibrary.amlegal.com/codes/paloalto/latest/paloalto_ca/0-0-0-62433": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://codelibrary.amlegal.com/codes/paloalto/latest/paloalto_ca/0-0-0-62433",
+      "last_modified": null,
+      "url": "https://codelibrary.amlegal.com/codes/paloalto/latest/paloalto_ca/0-0-0-62433"
+    },
+    "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-1076": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-1076",
+      "last_modified": null,
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-1076"
+    },
+    "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-53734": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-53734",
+      "last_modified": null,
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-53734"
+    },
+    "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-954": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-954",
+      "last_modified": null,
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-954"
+    },
+    "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_business/0-0-0-2352": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_business/0-0-0-2352",
+      "last_modified": null,
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_business/0-0-0-2352"
+    },
+    "https://codes.findlaw.com/ca/": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://codes.findlaw.com/ca/",
+      "last_modified": "Tue, 05 May 2026 21:51:21 GMT",
+      "url": "https://codes.findlaw.com/ca/"
+    },
+    "https://data.ca.gov/dataset/special-districts-listing": {
+      "code": 404,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://data.ca.gov/dataset/special-districts-listing",
+      "last_modified": null,
+      "url": "https://data.ca.gov/dataset/special-districts-listing"
+    },
+    "https://districts.bythenumbers.sco.ca.gov": {
+      "code": 200,
+      "content_length": "43832",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "W/\"1e2d66cdf155d4973f0c68d1cabfd8cd\"",
+      "final_url": "https://districts.bythenumbers.sco.ca.gov/",
+      "last_modified": null,
+      "url": "https://districts.bythenumbers.sco.ca.gov"
+    },
+    "https://ecode360.com": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html;charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://ecode360.com/user/login",
+      "last_modified": null,
+      "url": "https://ecode360.com"
+    },
+    "https://ecode360.com/42953564": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html;charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://ecode360.com/42953564",
+      "last_modified": null,
+      "url": "https://ecode360.com/42953564"
+    },
+    "https://ecode360.com/43447796": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html;charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://ecode360.com/43447796",
+      "last_modified": null,
+      "url": "https://ecode360.com/43447796"
+    },
+    "https://ecode360.com/44252522": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html;charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://ecode360.com/44252522",
+      "last_modified": null,
+      "url": "https://ecode360.com/44252522"
+    },
+    "https://ecode360.com/44512680": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html;charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://ecode360.com/44512680",
+      "last_modified": null,
+      "url": "https://ecode360.com/44512680"
+    },
+    "https://ecode360.com/47133583": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html;charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://ecode360.com/47133583",
+      "last_modified": null,
+      "url": "https://ecode360.com/47133583"
+    },
+    "https://frap.fire.ca.gov": {
+      "code": 403,
+      "content_length": "440",
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.fire.ca.gov/what-we-do/fire-resource-assessment-program",
+      "last_modified": null,
+      "url": "https://frap.fire.ca.gov"
+    },
+    "https://healdsburg.gov/DocumentCenter/View/9144/": {
+      "code": 200,
+      "content_length": "161625",
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": null,
+      "final_url": "https://healdsburg.gov/DocumentCenter/View/9144/Sewer-Lateral-Ordinance-PDF?bidId=",
+      "last_modified": null,
+      "url": "https://healdsburg.gov/DocumentCenter/View/9144/"
+    },
+    "https://larkspur.municipal.codes": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://larkspur.municipal.codes/",
+      "last_modified": null,
+      "url": "https://larkspur.municipal.codes"
+    },
+    "https://larkspur.municipal.codes/Code/15.40.040": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://larkspur.municipal.codes/Code/15.40.040",
+      "last_modified": null,
+      "url": "https://larkspur.municipal.codes/Code/15.40.040"
+    },
+    "https://law.cityofsanmateo.org": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://law.cityofsanmateo.org/",
+      "last_modified": null,
+      "url": "https://law.cityofsanmateo.org"
+    },
+    "https://law.cityofsanmateo.org/us/ca/cities/san-mateo/code/3.48.010": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://law.cityofsanmateo.org/us/ca/cities/san-mateo/code/3.48.010",
+      "last_modified": null,
+      "url": "https://law.cityofsanmateo.org/us/ca/cities/san-mateo/code/3.48.010"
+    },
+    "https://law.cityofsanmateo.org/us/ca/cities/san-mateo/code/7.38.432": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://law.cityofsanmateo.org/us/ca/cities/san-mateo/code/7.38.432",
+      "last_modified": null,
+      "url": "https://law.cityofsanmateo.org/us/ca/cities/san-mateo/code/7.38.432"
+    },
+    "https://law.justia.com/codes/california/": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://law.justia.com/codes/california/",
+      "last_modified": null,
+      "url": "https://law.justia.com/codes/california/"
+    },
+    "https://leginfo.legislature.ca.gov": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes.xhtml": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1101.4": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1101.4",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1101.4"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.19": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.19",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.19"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.6f": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.6f",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.6f"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51182"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=13113.8": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=13113.8",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=13113.8"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=17926": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=17926",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=17926"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=19211": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=19211",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=19211"
+    },
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911",
+      "last_modified": null,
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911"
+    },
+    "https://library.municode.com": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/",
+      "last_modified": null,
+      "url": "https://library.municode.com"
+    },
+    "https://library.municode.com/ca/daly_city": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/daly_city",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/daly_city"
+    },
+    "https://library.municode.com/ca/morgan_hill/codes/code_of_ordinances?nodeId=TIT13PUSE_CH13.20SEINWA_13.20.030DE": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/morgan_hill/codes/code_of_ordinances?nodeId=TIT13PUSE_CH13.20SEINWA_13.20.030DE",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/morgan_hill/codes/code_of_ordinances?nodeId=TIT13PUSE_CH13.20SEINWA_13.20.030DE"
+    },
+    "https://library.municode.com/ca/mountain_view/codes/code_of_ordinances?nodeId=PTIITHCO_CH29TA": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/mountain_view/codes/code_of_ordinances?nodeId=PTIITHCO_CH29TA",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/mountain_view/codes/code_of_ordinances?nodeId=PTIITHCO_CH29TA"
+    },
+    "https://library.municode.com/ca/napa_county/codes/code_of_ordinances?nodeId=TIT13WASEPUSE_CH13.16GEPRDE": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/napa_county/codes/code_of_ordinances?nodeId=TIT13WASEPUSE_CH13.16GEPRDE",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/napa_county/codes/code_of_ordinances?nodeId=TIT13WASEPUSE_CH13.16GEPRDE"
+    },
+    "https://library.municode.com/ca/oakland/codes/code_of_ordinances?nodeId=TIT13PUSE_CH13.08BUSE": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/oakland/codes/code_of_ordinances?nodeId=TIT13PUSE_CH13.08BUSE",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/oakland/codes/code_of_ordinances?nodeId=TIT13PUSE_CH13.08BUSE"
+    },
+    "https://library.municode.com/ca/pacifica/codes/code_of_ordinances?nodeId=TIT6SAHE_CH13WACO_ART6RESELA": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/pacifica/codes/code_of_ordinances?nodeId=TIT6SAHE_CH13WACO_ART6RESELA",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/pacifica/codes/code_of_ordinances?nodeId=TIT6SAHE_CH13WACO_ART6RESELA"
+    },
+    "https://library.municode.com/ca/richmond/codes/code_of_ordinances?nodeId=ARTXIIPUWO_CH12.17PRSELAOR": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/richmond/codes/code_of_ordinances?nodeId=ARTXIIPUWO_CH12.17PRSELAOR",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/richmond/codes/code_of_ordinances?nodeId=ARTXIIPUWO_CH12.17PRSELAOR"
+    },
+    "https://library.municode.com/ca/san_jose/codes/code_of_ordinances?nodeId=TIT4REFIBUTA_CH4.58REPRCOTA": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/san_jose/codes/code_of_ordinances?nodeId=TIT4REFIBUTA_CH4.58REPRCOTA",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/san_jose/codes/code_of_ordinances?nodeId=TIT4REFIBUTA_CH4.58REPRCOTA"
+    },
+    "https://library.municode.com/ca/san_jose/codes/code_of_ordinances?nodeId=TIT4REFIBUTA_CH4.59REPRTRTA": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/san_jose/codes/code_of_ordinances?nodeId=TIT4REFIBUTA_CH4.59REPRTRTA",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/san_jose/codes/code_of_ordinances?nodeId=TIT4REFIBUTA_CH4.59REPRTRTA"
+    },
+    "https://library.municode.com/ca/san_rafael/codes/code_of_ordinances?nodeId=TIT3FITA_CH3.22REPRTRTA": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/san_rafael/codes/code_of_ordinances?nodeId=TIT3FITA_CH3.22REPRTRTA",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/san_rafael/codes/code_of_ordinances?nodeId=TIT3FITA_CH3.22REPRTRTA"
+    },
+    "https://library.municode.com/ca/san_rafael/codes/code_of_ordinances?nodeId=TIT3FITA_CH3.22REPRTRTA_3.22.030RATA": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/san_rafael/codes/code_of_ordinances?nodeId=TIT3FITA_CH3.22REPRTRTA_3.22.030RATA",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/san_rafael/codes/code_of_ordinances?nodeId=TIT3FITA_CH3.22REPRTRTA_3.22.030RATA"
+    },
+    "https://library.municode.com/ca/saratoga/codes/code_of_ordinances": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/saratoga/codes/code_of_ordinances",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/saratoga/codes/code_of_ordinances"
+    },
+    "https://library.municode.com/ca/saratoga/codes/code_of_ordinances?nodeId=CH16BURE_ART16-71OCIN": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/saratoga/codes/code_of_ordinances?nodeId=CH16BURE_ART16-71OCIN",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/saratoga/codes/code_of_ordinances?nodeId=CH16BURE_ART16-71OCIN"
+    },
+    "https://library.municode.com/ca/vallejo/codes/municipal_code?nodeId=TIT3REFI_CH3.08REPRTRTA_3.08.030PA": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://library.municode.com/ca/vallejo/codes/municipal_code?nodeId=TIT3REFI_CH3.08REPRTRTA_3.08.030PA",
+      "last_modified": null,
+      "url": "https://library.municode.com/ca/vallejo/codes/municipal_code?nodeId=TIT3REFI_CH3.08REPRTRTA_3.08.030PA"
+    },
+    "https://napa.lafco.ca.gov": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "W/\"861845c44126b509af0134461779b641\"",
+      "final_url": "https://www.napa.lafco.ca.gov/",
+      "last_modified": null,
+      "url": "https://napa.lafco.ca.gov"
+    },
+    "https://osfm.fire.ca.gov/what-we-do/community-wildfire-preparedness-and-mitigation/fire-hazard-severity-zones": {
+      "code": 403,
+      "content_length": "502",
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://osfm.fire.ca.gov/what-we-do/community-wildfire-preparedness-and-mitigation/fire-hazard-severity-zones",
+      "last_modified": null,
+      "url": "https://osfm.fire.ca.gov/what-we-do/community-wildfire-preparedness-and-mitigation/fire-hazard-severity-zones"
+    },
+    "https://permitsonoma.org/opr": {
+      "code": 200,
+      "content_length": "19214",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://permitsonoma.org/opr",
+      "last_modified": null,
+      "url": "https://permitsonoma.org/opr"
+    },
+    "https://petaluma.municipal.codes": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://petaluma.municipal.codes/",
+      "last_modified": null,
+      "url": "https://petaluma.municipal.codes"
+    },
+    "https://petaluma.municipal.codes/Code/15.40.080": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://petaluma.municipal.codes/Code/15.40.080",
+      "last_modified": null,
+      "url": "https://petaluma.municipal.codes/Code/15.40.080"
+    },
+    "https://petaluma.municipal.codes/Code/4.20": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://petaluma.municipal.codes/Code/4.20",
+      "last_modified": null,
+      "url": "https://petaluma.municipal.codes/Code/4.20"
+    },
+    "https://qcode.us": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.generalcode.com/",
+      "last_modified": "Thu, 21 May 2026 18:57:47 GMT",
+      "url": "https://qcode.us"
+    },
+    "https://rodeosan.org/residents-businesses/sewer-laterals/": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://rodeosan.org/residents-businesses/sewer-laterals/",
+      "last_modified": null,
+      "url": "https://rodeosan.org/residents-businesses/sewer-laterals/"
+    },
+    "https://rossvalleyfire.org/prevention/resale-inspections": {
+      "code": 404,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.rossvalleyfire.gov/prevention/resale-inspections",
+      "last_modified": null,
+      "url": "https://rossvalleyfire.org/prevention/resale-inspections"
+    },
+    "https://santaclaralafco.org/cities-and-special-districts/special-district-profiles": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://santaclaralafco.org/cities-and-special-districts/special-district-profiles",
+      "last_modified": null,
+      "url": "https://santaclaralafco.org/cities-and-special-districts/special-district-profiles"
+    },
+    "https://sausalitomarincitysanitarydistrict.com/customer-information/sewer-laterals/sewer-lateral-compliance-certificates/": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://sausalitomarincitysanitarydistrict.com/customer-information/sewer-laterals/sewer-lateral-compliance-certificates/",
+      "last_modified": null,
+      "url": "https://sausalitomarincitysanitarydistrict.com/customer-information/sewer-laterals/sewer-lateral-compliance-certificates/"
+    },
+    "https://solanolafco.org": {
+      "code": "ERR",
+      "content_length": null,
+      "content_type": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='solanolafco.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='solanolafco.org', port=443): Failed to resolve 'solanolafco.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "etag": null,
+      "final_url": null,
+      "last_modified": null,
+      "url": "https://solanolafco.org"
+    },
+    "https://sonomalafco.org": {
+      "code": 200,
+      "content_length": "12240",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://sonomalafco.org/",
+      "last_modified": null,
+      "url": "https://sonomalafco.org"
+    },
+    "https://southsanfranciscoca.prelive.opencities.com/files/assets/public/v/1/public-works/documents/sewer-lateral-application.pdf": {
+      "code": 200,
+      "content_length": "70836",
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": "\"e3507f26-596c-436e-9040-3038cf44b5e6\"",
+      "final_url": "https://southsanfranciscoca.prelive.opencities.com/files/assets/public/v/1/public-works/documents/sewer-lateral-application.pdf",
+      "last_modified": "Mon, 17 Mar 2025 10:42:53 GMT",
+      "url": "https://southsanfranciscoca.prelive.opencities.com/files/assets/public/v/1/public-works/documents/sewer-lateral-application.pdf"
+    },
+    "https://www.bornstein.law/wp-content/uploads/2019/07/OaklandPointofSaleOrdinance.pdf": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.bornstein.law/wp-content/uploads/2019/07/OaklandPointofSaleOrdinance.pdf",
+      "last_modified": "Sun, 21 Jul 2019 19:10:14 GMT",
+      "url": "https://www.bornstein.law/wp-content/uploads/2019/07/OaklandPointofSaleOrdinance.pdf"
+    },
+    "https://www.californiacityfinance.com/PropTransfTaxRates.pdf": {
+      "code": 200,
+      "content_length": "1151",
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.californiacityfinance.com/PropTransfTaxRates.pdf",
+      "last_modified": null,
+      "url": "https://www.californiacityfinance.com/PropTransfTaxRates.pdf"
+    },
+    "https://www.centralmarinfire.org/resale": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.centralmarinfire.org/resale",
+      "last_modified": "Sat, 23 May 2026 22:42:24 GMT",
+      "url": "https://www.centralmarinfire.org/resale"
+    },
+    "https://www.centralsan.org/permit-faqs": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.centralsan.org/permit-faqs",
+      "last_modified": "Sat, 23 May 2026 22:40:12 +0000",
+      "url": "https://www.centralsan.org/permit-faqs"
+    },
+    "https://www.ci.larkspur.ca.us/816/Resale-Inspection-Report": {
+      "code": 200,
+      "content_length": "26539",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.ci.larkspur.ca.us/816/Resale-Inspection-Report",
+      "last_modified": null,
+      "url": "https://www.ci.larkspur.ca.us/816/Resale-Inspection-Report"
+    },
+    "https://www.ci.millbrae.ca.us/332/Testing-Sanitary-Sewer-Lateral-Upon-Tran": {
+      "code": 200,
+      "content_length": "31104",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.ci.millbrae.ca.us/332/Testing-Sanitary-Sewer-Lateral-Upon-Tran",
+      "last_modified": null,
+      "url": "https://www.ci.millbrae.ca.us/332/Testing-Sanitary-Sewer-Lateral-Upon-Tran"
+    },
+    "https://www.ci.richmond.ca.us/DocumentCenter/View/47264/Measure-H---Documentary-Transfer-Tax---full-text-PDF": {
+      "code": 200,
+      "content_length": "15188",
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.ci.richmond.ca.us/DocumentCenter/View/47264/Measure-H---Documentary-Transfer-Tax---full-text-PDF",
+      "last_modified": null,
+      "url": "https://www.ci.richmond.ca.us/DocumentCenter/View/47264/Measure-H---Documentary-Transfer-Tax---full-text-PDF"
+    },
+    "https://www.cityofpacifica.org/departments/public-works/wastewater-treatment/wastewater-collection/sewer-lateral-compliance-certificates": {
+      "code": 403,
+      "content_length": "559",
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.cityofpacifica.org/departments/public-works/wastewater-treatment/wastewater-collection/sewer-lateral-compliance-certificates",
+      "last_modified": null,
+      "url": "https://www.cityofpacifica.org/departments/public-works/wastewater-treatment/wastewater-collection/sewer-lateral-compliance-certificates"
+    },
+    "https://www.cityofsanmateo.org/4311/Private-Sewer-Lateral-Ordinance": {
+      "code": 200,
+      "content_length": "24532",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.cityofsanmateo.org/4311/Private-Sewer-Lateral-Ordinance",
+      "last_modified": null,
+      "url": "https://www.cityofsanmateo.org/4311/Private-Sewer-Lateral-Ordinance"
+    },
+    "https://www.codepublishing.com": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.codepublishing.com/",
+      "last_modified": null,
+      "url": "https://www.codepublishing.com"
+    },
+    "https://www.codepublishing.com/CA/Hercules/html/Hercules05/Hercules0510.html": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.codepublishing.com/CA/Hercules/html/Hercules05/Hercules0510.html",
+      "last_modified": null,
+      "url": "https://www.codepublishing.com/CA/Hercules/html/Hercules05/Hercules0510.html"
+    },
+    "https://www.codepublishing.com/CA/MarinCSD5/html/MarinCSD503/MarinCSD50305.html": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.codepublishing.com/CA/MarinCSD5/html/MarinCSD503/MarinCSD50305.html",
+      "last_modified": null,
+      "url": "https://www.codepublishing.com/CA/MarinCSD5/html/MarinCSD503/MarinCSD50305.html"
+    },
+    "https://www.codepublishing.com/CA/Millbrae/html/Millbrae08/Millbrae0820.html": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.codepublishing.com/CA/Millbrae/html/Millbrae08/Millbrae0820.html",
+      "last_modified": null,
+      "url": "https://www.codepublishing.com/CA/Millbrae/html/Millbrae08/Millbrae0820.html"
+    },
+    "https://www.codepublishing.com/CA/WCWD/html/westcowastewater03/westcowastewater0320.html": {
+      "code": 403,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.codepublishing.com/CA/WCWD/html/westcowastewater03/westcowastewater0320.html",
+      "last_modified": null,
+      "url": "https://www.codepublishing.com/CA/WCWD/html/westcowastewater03/westcowastewater0320.html"
+    },
+    "https://www.contracostalafco.org": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.contracostalafco.org/",
+      "last_modified": null,
+      "url": "https://www.contracostalafco.org"
+    },
+    "https://www.contracostavote.gov/wp-content/uploads/Ordinance-No.-2018-03.pdf": {
+      "code": 200,
+      "content_length": "4370481",
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": "\"42b031-6177ed74a6ca8\"",
+      "final_url": "https://www.contracostavote.gov/wp-content/uploads/Ordinance-No.-2018-03.pdf",
+      "last_modified": "Thu, 02 May 2024 20:56:45 GMT",
+      "url": "https://www.contracostavote.gov/wp-content/uploads/Ordinance-No.-2018-03.pdf"
+    },
+    "https://www.cortemadera.gov/745/Private-Sewer-Lateral-Ordinance": {
+      "code": 200,
+      "content_length": "31232",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.cortemadera.gov/745/Private-Sewer-Lateral-Ordinance",
+      "last_modified": null,
+      "url": "https://www.cortemadera.gov/745/Private-Sewer-Lateral-Ordinance"
+    },
+    "https://www.csda.net/about-special-districts/map": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.csda.net/about-special-districts/map",
+      "last_modified": null,
+      "url": "https://www.csda.net/about-special-districts/map"
+    },
+    "https://www.cvsan.org/wastewater/private_sewer_lateral_program.php": {
+      "code": 200,
+      "content_length": "20320",
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.cvsan.org/wastewater/private_sewer_lateral_program.php",
+      "last_modified": null,
+      "url": "https://www.cvsan.org/wastewater/private_sewer_lateral_program.php"
+    },
+    "https://www.dalycity.org/267/Residential-Requirements-Report-3R": {
+      "code": 200,
+      "content_length": "31791",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.dalycity.org/267/Residential-Requirements-Report-3R",
+      "last_modified": null,
+      "url": "https://www.dalycity.org/267/Residential-Requirements-Report-3R"
+    },
+    "https://www.eastbaypsl.com/": {
+      "code": 200,
+      "content_length": "12767",
+      "content_type": "text/html",
+      "error": null,
+      "etag": "W/\"12767-1777586248000\"",
+      "final_url": "https://www.eastbaypsl.com/",
+      "last_modified": "Thu, 30 Apr 2026 21:57:28 GMT",
+      "url": "https://www.eastbaypsl.com/"
+    },
+    "https://www.eastbaypsl.com/doc/RegionalPSLOrdinance.pdf": {
+      "code": 200,
+      "content_length": "232735",
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": "W/\"232735-1558630664000\"",
+      "final_url": "https://www.eastbaypsl.com/doc/RegionalPSLOrdinance.pdf",
+      "last_modified": "Thu, 23 May 2019 16:57:44 GMT",
+      "url": "https://www.eastbaypsl.com/doc/RegionalPSLOrdinance.pdf"
+    },
+    "https://www.hillsborough.net/DocumentCenter/View/426/Private-Sewer-Lateral-Inspection-Ordinance": {
+      "code": 200,
+      "content_length": "11388999",
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.hillsborough.net/DocumentCenter/View/426/Private-Sewer-Lateral-Inspection-Ordinance",
+      "last_modified": null,
+      "url": "https://www.hillsborough.net/DocumentCenter/View/426/Private-Sewer-Lateral-Inspection-Ordinance"
+    },
+    "https://www.homeguard.com": {
+      "code": 200,
+      "content_length": "23932",
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://homeguard.com/",
+      "last_modified": "Sat, 23 May 2026 12:12:30 GMT",
+      "url": "https://www.homeguard.com"
+    },
+    "https://www.ironhousesanitarydistrict.com/287/Private-Sewer-Regulations-and-Replacemen": {
+      "code": 404,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.ironhousesanitarydistrict.com/287/Private-Sewer-Regulations-and-Replacemen",
+      "last_modified": null,
+      "url": "https://www.ironhousesanitarydistrict.com/287/Private-Sewer-Regulations-and-Replacemen"
+    },
+    "https://www.lgvsd.org/files/2c5254daf/LATERAL-INSPECTION-APPLICATION-3_4_21Fill.pdf": {
+      "code": 200,
+      "content_length": "332560",
+      "content_type": "application/pdf; charset=utf-8",
+      "error": null,
+      "etag": "\"f43d6308327d2486726253fd020522d6\"",
+      "final_url": "https://www.lgvsd.org/files/2c5254daf/LATERAL-INSPECTION-APPLICATION-3_4_21Fill.pdf",
+      "last_modified": "Sun, 22 Oct 2023 21:21:18 GMT",
+      "url": "https://www.lgvsd.org/files/2c5254daf/LATERAL-INSPECTION-APPLICATION-3_4_21Fill.pdf"
+    },
+    "https://www.lgvsd.org/sewer-lateral-ordinance": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "W/\"d53e1a9febc205dab05562e5ab88879d\"",
+      "final_url": "https://www.lgvsd.org/sewer-lateral-ordinance",
+      "last_modified": null,
+      "url": "https://www.lgvsd.org/sewer-lateral-ordinance"
+    },
+    "https://www.marinlafco.org/special-districts-list": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "W/\"6aff110ce810f24a6c1bc9e5460a33a8\"",
+      "final_url": "https://www.marinlafco.org/special-districts-list",
+      "last_modified": null,
+      "url": "https://www.marinlafco.org/special-districts-list"
+    },
+    "https://www.millvalleylibrary.org/764/Sewer-Lateral-Ordinance": {
+      "code": 200,
+      "content_length": "27406",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.millvalleylibrary.org/764/Sewer-Lateral-Ordinance",
+      "last_modified": null,
+      "url": "https://www.millvalleylibrary.org/764/Sewer-Lateral-Ordinance"
+    },
+    "https://www.mofd.org/": {
+      "code": 403,
+      "content_length": "366",
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.mofd.org/",
+      "last_modified": null,
+      "url": "https://www.mofd.org/"
+    },
+    "https://www.morgan-hill.ca.gov/2216/Water-Conservation-Ordinance": {
+      "code": "ERR",
+      "content_length": null,
+      "content_type": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.morgan-hill.ca.gov', port=443): Max retries exceeded with url: /2216/Water-Conservation-Ordinance (Caused by NameResolutionError(\"HTTPSConnection(host='www.morgan-hill.ca.gov', port=443): Failed to resolve 'www.morgan-hill.ca.gov' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "etag": null,
+      "final_url": null,
+      "last_modified": null,
+      "url": "https://www.morgan-hill.ca.gov/2216/Water-Conservation-Ordinance"
+    },
+    "https://www.morgan-hill.ca.gov/2302/Utility-Inspections-at-Property-Sale": {
+      "code": "ERR",
+      "content_length": null,
+      "content_type": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.morgan-hill.ca.gov', port=443): Max retries exceeded with url: /2302/Utility-Inspections-at-Property-Sale (Caused by NameResolutionError(\"HTTPSConnection(host='www.morgan-hill.ca.gov', port=443): Failed to resolve 'www.morgan-hill.ca.gov' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "etag": null,
+      "final_url": null,
+      "last_modified": null,
+      "url": "https://www.morgan-hill.ca.gov/2302/Utility-Inspections-at-Property-Sale"
+    },
+    "https://www.morgan-hill.ca.gov/DocumentCenter/View/39165/Ordinance-2323-Water-Conservation-Ordinance": {
+      "code": "ERR",
+      "content_length": null,
+      "content_type": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.morgan-hill.ca.gov', port=443): Max retries exceeded with url: /DocumentCenter/View/39165/Ordinance-2323-Water-Conservation-Ordinance (Caused by NameResolutionError(\"HTTPSConnection(host='www.morgan-hill.ca.gov', port=443): Failed to resolve 'www.morgan-hill.ca.gov' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "etag": null,
+      "final_url": null,
+      "last_modified": null,
+      "url": "https://www.morgan-hill.ca.gov/DocumentCenter/View/39165/Ordinance-2323-Water-Conservation-Ordinance"
+    },
+    "https://www.pinole.gov/sanitary-sewer-lateral/": {
+      "code": 200,
+      "content_length": "48657",
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.pinole.gov/sanitary-sewer-lateral/",
+      "last_modified": null,
+      "url": "https://www.pinole.gov/sanitary-sewer-lateral/"
+    },
+    "https://www.rvsd.org/176/Compliance": {
+      "code": 200,
+      "content_length": "31160",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.rvsd.org/176/Compliance",
+      "last_modified": null,
+      "url": "https://www.rvsd.org/176/Compliance"
+    },
+    "https://www.sanbruno.ca.gov/453/Point-of-Sale-Sewer-Lateral-Requirement": {
+      "code": 200,
+      "content_length": "30329",
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.sanbruno.ca.gov/453/Point-of-Sale-Sewer-Lateral-Requirement",
+      "last_modified": null,
+      "url": "https://www.sanbruno.ca.gov/453/Point-of-Sale-Sewer-Lateral-Requirement"
+    },
+    "https://www.sani5.org/permits-and-lateral-sewer-inspections": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "W/\"6f669be6d73f744220a8750d20d74b5d\"",
+      "final_url": "https://www.sani5.org/permits-and-lateral-sewer-inspections",
+      "last_modified": null,
+      "url": "https://www.sani5.org/permits-and-lateral-sewer-inspections"
+    },
+    "https://www.sanmateolafco.org": {
+      "code": 200,
+      "content_length": "18407",
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": "W/\"1779529759\"",
+      "final_url": "https://www.smcgov.org/lafco",
+      "last_modified": "Sat, 23 May 2026 09:49:19 GMT",
+      "url": "https://www.sanmateolafco.org"
+    },
+    "https://www.sausalito.gov/departments/community-development/building-division/resale-requirements": {
+      "code": 403,
+      "content_length": "504",
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.sausalito.gov/departments/community-development/building-division/resale-requirements",
+      "last_modified": null,
+      "url": "https://www.sausalito.gov/departments/community-development/building-division/resale-requirements"
+    },
+    "https://www.sf.gov/request3r": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "\"k0whxvn96s3i5r\"",
+      "final_url": "https://www.sf.gov/request3r",
+      "last_modified": null,
+      "url": "https://www.sf.gov/request3r"
+    },
+    "https://www.sfenvironment.org/residential-energy-conservation-ordinance": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.sfenvironment.org/residential-energy-conservation-ordinance",
+      "last_modified": null,
+      "url": "https://www.sfenvironment.org/residential-energy-conservation-ordinance"
+    },
+    "https://www.sfgov.org/lafco/": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "\"pnkhn0hii8460i\"",
+      "final_url": "https://www.sf.gov/department-local-agency-formation-commission",
+      "last_modified": null,
+      "url": "https://www.sfgov.org/lafco/"
+    },
+    "https://www.sonomawater.org/svlateral-inspections": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.sonomawater.org/svlateral-inspections",
+      "last_modified": null,
+      "url": "https://www.sonomawater.org/svlateral-inspections"
+    },
+    "https://www.stegesan.org/private-sewer-lateral": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "W/\"bc1f56d1f92898afdf1ffd678f4cd6b4\"",
+      "final_url": "https://www.stegesan.org/private-sewer-lateral",
+      "last_modified": null,
+      "url": "https://www.stegesan.org/private-sewer-lateral"
+    },
+    "https://www.tamcsd.org/sewer-lateral-inspection-repair/": {
+      "code": 200,
+      "content_length": "20729",
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.tamcsd.org/sewer-lateral-inspection-repair/",
+      "last_modified": null,
+      "url": "https://www.tamcsd.org/sewer-lateral-inspection-repair/"
+    },
+    "https://www.town.crockett.ca.us/sewer-lateral-compliance-ordinance": {
+      "code": 200,
+      "content_length": null,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "etag": "W/\"76ad29f4f6fd1b51e70603f1b10e84c2\"",
+      "final_url": "https://www.town.crockett.ca.us/sewer-lateral-compliance-ordinance",
+      "last_modified": null,
+      "url": "https://www.town.crockett.ca.us/sewer-lateral-compliance-ordinance"
+    },
+    "https://www.vallejowastewater.org/DocumentCenter/View/1507/": {
+      "code": 200,
+      "content_length": "229613",
+      "content_type": "application/pdf",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.vallejowastewater.org/DocumentCenter/View/1507/Establishing-Requirements-for-Constructing-Evaluating-Repairing-Replacing-and-Maintaining-Upper-Sewer-Laterals-Ord-2025-73-Effective-7125?bidId=",
+      "last_modified": null,
+      "url": "https://www.vallejowastewater.org/DocumentCenter/View/1507/"
+    },
+    "https://www.woodsidefire.org/our-district/fire-prevention-division/ab-38-fire-safety-inspections": {
+      "code": 403,
+      "content_length": "515",
+      "content_type": "text/html",
+      "error": null,
+      "etag": null,
+      "final_url": "https://www.woodsidefire.org/our-district/fire-prevention-division/ab-38-fire-safety-inspections",
+      "last_modified": null,
+      "url": "https://www.woodsidefire.org/our-district/fire-prevention-division/ab-38-fire-safety-inspections"
+    }
+  }
+}
