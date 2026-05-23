@@ -1,0 +1,2959 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<meta http-equiv="Content-type" content="text/html; charset=UTF-8" />
+<!-- Google Tag Manager for GA4 -->
+				<script>(function(w,d,s,l,i){w.GAMeasurementID='G-6XJ61JQWG4';w[l]=w[l]||[];w[l].push({'gtm.start':
+				new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+				j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+				'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+				})(window,document,'script','cpDataLayerGA4','GTM-K73C5PS');</script>
+				<!-- End Google Tag Manager for GA4 -->
+				<script type='text/javascript'>
+					var enableTelemetry = 'false'
+					var aiConfig = {
+					instrumentationKey: '1cde048e-3185-4906-aa46-c92a7312b60f'						
+					}
+					var appInsights = window.appInsights || function (a) { function b(a) { c[a] = function () { var b = arguments; c.queue.push(function () { c[a].apply(c, b) }) } } var c = { config: a }, d = document, e = window; setTimeout(function () { var b = d.createElement('script'); b.src = a.url || 'https://js.monitor.azure.com/scripts/a/ai.0.js', d.getElementsByTagName('script')[0].parentNode.appendChild(b) }); try { c.cookie = d.cookie } catch (a) { } c.queue = []; for (var f = ['Event', 'Exception', 'Metric', 'PageView', 'Trace', 'Dependency']; f.length;)b('track' + f.pop()); if (b('setAuthenticatedUserContext'), b('clearAuthenticatedUserContext'), b('startTrackEvent'), b('stopTrackEvent'), b('startTrackPage'), b('stopTrackPage'), b('flush'), !a.disableExceptionTracking) { f = 'onerror', b('_' + f); var g = e[f]; e[f] = function (a, b, d, e, h) { var i = g && g(a, b, d, e, h); return !0 !== i && c['_' + f](a, b, d, e, h), i } } return c }(aiConfig);
+					window.appInsights = appInsights, appInsights.queue && 0 === appInsights.queue.length;
+					// Add telemetry initializer
+					appInsights.queue.push(function() {
+						appInsights.context.addTelemetryInitializer(function(envelope) {
+							var telemetryItem = envelope.data.baseData;
+							// To check the telemetry item’s type:
+							if (!false)
+							{
+								//If the telemetry is not enabled, we still want to capture Google map custom event, so only allow that
+								if (envelope.name.indexOf('.Event') == -1)
+									return false;
+							}
+						});
+					});						
+					appInsights.trackPageView();
+				</script>
+	<script>
+		function populateAntiForgery(token) {
+			var input = document.createElement("input");
+			input.name = "__RequestVerificationToken";
+			input.type = "hidden";
+			input.value = token;
+			var absPat = /^https?:\/\/|^\/\//i;
+			var forms = document.getElementsByTagName("form");
+			for (var i = 0; i < forms.length; i++) {
+				if (forms[i].method == "post" &&
+					!forms[i].querySelector('[name="__RequestVerificationToken"]') &&
+					!absPat.test(forms[i].getAttribute("action"))) {
+					forms[i].appendChild(input.cloneNode());
+				}
+			}
+		}
+
+		function getAntiForgeryToken(callback, error) {
+			var xhr = new XMLHttpRequest();
+			xhr.open("GET", "/antiforgery");
+			xhr.addEventListener("load", function() {
+				try {
+					if (this.status !== 200) {
+						throw Error("Invalid status. Could not retrieve antiforgery token.");
+		}
+					var obj = JSON.parse(this.responseText);
+					callback(obj.token);
+				} catch (e) {
+					typeof error === "function" && error(e);
+				}
+			});
+			xhr.send();
+		}
+
+		getAntiForgeryToken(function(token) {
+			if (document.readyState === "complete"
+				|| document.readyState === "loaded" 
+				|| document.readyState === "interactive") {
+				populateAntiForgery(token);
+				return;
+			}
+			document.addEventListener("DOMContentLoaded", function() {
+				populateAntiForgery(token);
+			}, false);
+		}, console.error);
+			</script>
+			
+
+	<script type="text/javascript">
+		window.departmentHeader = {"DepartmentHeaderId":1228,"DepartmentHeaderName":"Economic & Community Development"};
+		window.pageSectionTracker = {};
+		window.isResponsiveEnabled = true;
+		window.isRemoveSetHeights= false;
+		if (window.isRemoveSetHeights) {
+			document.documentElement.className += ' removeSetHeights';
+		}
+		window.mainMenuMediaQuery = 'screen and (max-width: 40em)';
+		window.isMobileBrowserIncludingTablets = false;
+		window.fixedResponsiveMenu = false;
+		window.fullWidthResponsiveMenu = false;
+		window.responsiveMenuHeight = '';
+		window.responsiveMenuFontSize = '';
+		window.isContentAdvisor = false;
+		(function () {
+			window.setSizeCookie = function () {
+				document.cookie = "dpi=" + window.devicePixelRatio + "; path=/";
+				document.cookie = "viewportWidth=" + window.innerWidth + "; path=/";
+				document.cookie = "viewportHeight=" + window.innerHeight + "; path=/";
+				if (screen && screen.width && screen.height) {
+					document.cookie = "screenWidth=" + screen.width + "; path=/";
+					document.cookie = "screenHeight=" + screen.height + "; path=/";
+				}
+				document.cookie = "responsiveGhost=1; path=/";
+			};
+
+			setSizeCookie();
+		}());
+	</script>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<script async src="https://docaccess.com/docbox.js"></script>
+	
+	<meta name="category0" content="Home" />
+<meta name="category1" content="Government" />
+<meta name="category2" content="Departments" />
+<meta name="category3" content="Economic Development" />
+<meta name="category4" content="Divisions" />
+<meta name="category5" content="Building" />
+<meta name="category6" content="Permits" />
+<meta name="category7" content="Residential Requirements Report (3R)" />
+
+	
+	<meta name="theme-color" content="rgb(5, 44, 137)">
+	<link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
+	<link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+		<title>Residential Requirements Report (3R) | Daly City, CA</title>
+
+		<meta name="description" content="Daly City Ordinance Number 992 requires an owner of residential property of two units or less to obtain a Residential Requirements Report (3R) prior to entering into an agreement of sale.">
+			<script src="/Assets/Scripts/jQuery/jquery-3.7.1.min.js"></script>
+	<script src="/Assets/Scripts/jQuery/jquery-migrate-3.5.2.min.js" type="text/javascript"></script>
+	
+
+	<!--[if IE 6]><script language="JavaScript" type="text/javascript"> var isie6 = true; </script><![endif]-->
+	<!--[if IE 7]><script language="JavaScript" type="text/javascript"> var isie7 = true; </script><![endif]-->
+	<!--[if IE 8]><script language="JavaScript" type="text/javascript"> var isie8 = true; </script><![endif]-->
+	<!--[if IE 9]><script language="JavaScript" type="text/javascript"> var isie8 = true; </script><![endif]-->
+	<script type="text/javascript"><!--
+	var intCountryCode = 840;
+	var order = '';
+//--></script>
+	
+	<link href="/-1465647691.css" rel="stylesheet" type="text/css" />	<link href="/1339455953.css" rel="stylesheet" type="text/css" />
+
+	<link rel="stylesheet" type="text/css" href="/Assets/Styles/Print.css" media="print">
+	<script type="text/javascript">
+		window.Pages = window.Pages || {};
+		// FrontEnd RWD initialization
+		window.Pages.rwdReady = $.Deferred();
+		window.Pages.toolBarDeferred = $.Deferred();
+		window.Pages.rwdSetupComplete = $.Deferred();
+		window.Pages.megaMenuLoaded = $.Deferred();
+		window.Pages.angularToolbarComplete = $.Deferred();
+		window.Pages.frontEndToolbarComplete = $.Deferred();
+	</script>
+	<!--CPHeadContent-->
+	<script src="/739942322.js" type="text/javascript"></script>
+	
+	
+	
+	
+
+
+
+
+	<!--[if lte IE 8]><link rel="stylesheet" type="text/css" href="/App_Themes/ie8.css"><![endif]-->
+	<!--[if lte IE 7]><link rel="stylesheet" type="text/css" href="/App_Themes/ie7.css"><![endif]-->
+	<!--[if lte IE 6]><link rel="stylesheet" type="text/css" href="/App_Themes/ie6.css"><![endif]-->
+	<!--[if lt IE 9]><script type="text/javascript" src="/Scripts/html5.js"></script><![endif]-->
+
+	<script type="text/javascript">
+		setEditorVariables(false, 840);
+		function getPrintPreviewType() { return 0; } function printPreview() {pPreview(getPrintPreviewType()); }
+	</script>
+	<script src="/Assets/Scripts/AlpineJS/3.14.1/alpine.min.js" type="text/javascript" defer="defer"></script>
+</head>
+<body class="wide " >
+
+    <script>jQuery(document).click(function (event) {
+	var target = jQuery(event.target);
+	if (target.attr('src') && target.parents('.image').length && target.parents('.widget').length) {
+		var text = target.attr('title');
+		
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Image',
+				eventAction: 'Image - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.is('button') || target.hasClass('button') || target.parents().hasClass('button')) {
+		var text = "";
+		if (target.parents('.button')[0]) {
+			text = target.parents('.button').first().text();
+		} else if (target.text().length) {
+			text = target.text();
+		} else if (target.attr('title').length) {
+			text = target.attr('title');
+		}
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Button',
+				eventAction: 'Button - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetCustomHtml').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Custom Html',
+				eventAction: 'Custom Html Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.editor').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Editor',
+				eventAction: 'Editor Link Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.GraphicLinks').length) {
+		var text = "";
+		var targetGraphicLink = target;
+		if (target.hasClass('widgetGraphicLinksLink')) {
+			targetGraphicLink = jQuery(target.children()[0]);
+		}
+		if (targetGraphicLink.hasClass('text')) {
+			text = targetGraphicLink.text();
+		} else if (targetGraphicLink.attr('src').length) {
+			if (targetGraphicLink.attr('alt').length) {
+				text = targetGraphicLink.attr('alt');
+			} else {
+				text = targetGraphicLink.attr('src');
+			}
+		} else {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Graphic Links',
+				eventAction: 'Graphic Link - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.InfoAdvanced').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Info Advanced',
+				eventAction: 'Info Advanced Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.list').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'List',
+				eventAction: 'List Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.megaMenuItem').length || target.parents('.topMenuItem').length) {
+		var megaMenuText = jQuery('.topMenuItem.mouseover').find('span').text();
+		var breadCrumbs = [];
+		jQuery('.breadCrumbs > li').each(function () {
+			 breadCrumbs.push(this.textContent);
+		});
+		var pageTitle = breadCrumbs.join('>');
+		var subTitleText = target.parents('.megaMenuItem').children('.widgetTitle').children().text();
+		var text = "";
+		if (pageTitle) {
+			text += pageTitle + " | ";
+		} else {
+			text += document.title + ' - ';
+		}
+		if (target.text() == "" && megaMenuText == "") {
+			text += "N/A";
+		} else if (target.text().length && megaMenuText.length) {
+			if (megaMenuText == target.text()) {
+				text += megaMenuText;
+			} else {
+				text += megaMenuText + " - " + subTitleText + " - " + target.text();
+			}
+		} else if (target.text() == "") {
+			text += megaMenuText;
+		} else {
+			text += target.text();
+		}
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Mega Menu',
+				eventAction: 'Mega Menu : ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetNewsFlash').length && target.parents('.widgetItem').length) {
+		var text = jQuery(target.parents('.widgetItem')[0]).find('.widgetTitle').children().text();
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'News Flash',
+				eventAction: 'News Flash - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.hasClass('widgetQuickLinksLink') || target.find('.widgetQuickLinksLink').length) {
+		var text = target.text();
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Quick Links',
+				eventAction: 'Quick Links - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.attr('src') && target.parents('.cpSlideshow').length) {
+		var text = target.attr('title');
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Slideshow',
+				eventAction: 'Slideshow - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetText').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Text',
+				eventAction: 'Text Link Clicked',
+				eventLabel: window.location.href
+			});
+	}
+});</script>
+	<div id="popoverModal" class="cp-PopOver cp-PopOver--modal cp-AdminWrap" style="position: fixed; display: none;">
+	<div class="cp-PopOver-header">
+		<h3 class="cp-PopOver-title"></h3>
+		<button class="cp-Btn cp-PopOver-close" onclick="closePopOverModal(event)">
+			<svg class="cp-Icon--close" alt="close" title="close">
+				<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconClose"></use>
+			</svg>
+		</button>
+	</div>
+	<div id="cpPopOverBody" class="cp-PopOver-body">
+		<form id="cpPopOverForm" name="cpPopOverForm" novalidate></form>
+	</div>
+	<div id="cpPopOverFooter" class="cp-PopOver-footer">
+		<div class="cp-BtnGroup" id="actionButtons">
+			<!-- Action buttons will be dynamically added here -->
+		</div>
+	</div>
+</div>
+    <div id="fb-root"></div>
+<div id=skipToContentLinks>
+<a href="#cc715e4e1a-36a9-466b-81c7-015c44a850f1" target="_self" class="skipToContentLink">Skip to Main Content</a>
+</div>
+    <form id="frmReferenceFormForTelerikEditorDialogs"></form>
+
+        <input type="hidden" id="GoogleMapsKey" value="AIzaREDACTED-third-party-google-api-key" />
+
+
+
+    <input type="hidden" id="cpcDomain" value="https://cp-civicplusuniversity2.civicplus.com">
+    <input type="hidden" id="hdnStructureID" value="11" />
+    <input type="hidden" id="hdnContentCollectionID" value="c8b6191f-0d3b-4ed2-a2e9-82f92900df47" />
+    <input type="hidden" id="hdnWorkingCopyID" value="00000000-0000-0000-0000-000000000000" />
+    <input type="hidden" id="hdnThemeID" value="25" />
+    <input type="hidden" id="pageIsFrontEnd" value="true" />
+    <input type="hidden" id="pageModuleID" />
+    <input type="hidden" id="pagePageID" value="267" />
+
+    <div id="stickyPlaceholder"></div>
+    <div id="outer-wrap" class="outer-wrap">
+        <div id="inner-wrap" class="inner-wrap">
+                <div id="divToolbars" class="cpToolbars newCP mui-fixed" style="">
+                    
+
+
+
+<!-- Begin Signed Out Bar -->
+<div class="cpToolbar user public">
+    <div class="inner selfClear">
+        <p class="dropdown"><a href="/MyAccount/ProfileCreate" class="myConnections" id="signedOutToolbarCreateProfileButton">Create a Website Account</a> <span class="welcomeMessage">- Manage notification subscriptions, save form progress and more. &nbsp;&nbsp;</span></p>
+        <ul class="nav secondary">
+	        <li><a href="/MyAccount" class="button" id="loggedOutToolbarSignInButton">Website Sign In</a></li>
+        </ul>
+    </div>
+</div>
+<script>
+    $(document).ready(function () {
+        $('#signedOutToolbarCreateProfileButton').click(function (event) {
+            event.preventDefault();
+            window.location.href = '/MyAccount/ProfileCreate?from=url&url=/&dn=' + window.location.origin;
+        });
+
+			
+				$('#loggedOutToolbarSignInButton').click(function (event) {
+					event.preventDefault();
+					window.location.href = '/MyAccount/?from=url&url=' + encodeURIComponent(window.location.href.replace(window.location.origin, '')) + '&dn=' + window.location.host;
+				});
+			
+
+		if ('False' == 'True') {
+            $('#loggedOutToolbarSignInButton').hide();
+		}
+    })
+</script>
+<!-- End Signed Out Bar -->
+
+                </div>
+            <div id="bodyWrapper">
+                <div id="mainNavHolderMobile" class="mainNavHolderMobile"></div>
+                
+<div data-cpRole="structuralContainer" id="bodyContainerTS">
+<!-- <div data-cpRole="banner" id="banner2" class="fixedBannerTS"></div> --><!-- Header Container --><header data-cpRole="structuralContainer" id="headerContainerTS">
+<div class="siteWrap10" id="flexHeaderTS"><div data-cpRole="banner" id="bannerLogoTS" class="bannerLogoTS empty">
+
+
+
+
+				<a id="bannerLogoTS-187" style="			display: block; text-align: center;
+" class="bannerObject" href="/1228" target="_self"><img alt="Daly City CA Economic Development Homepage" class="bannerObject" height="86" src="/ImageRepository/Document?documentID=10926" width="320" /></a>
+</div><div data-cpRole="contentContainer" id="homeTS">	<div id="cc37da8b55-1ee1-4f31-bd5d-06340f4f9dac" data-containerid="37da8b55-1ee1-4f31-bd5d-06340f4f9dac" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="c7ea9b47-0ca7-47f4-bd89-af4aaeb1871f">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id2713090f-0396-491c-9d22-100e1e82afda" style="" data-widgetcontainerid="2713090f-0396-491c-9d22-100e1e82afda">	
+<div data-widget-id="0a9a1b48-f89e-4ef2-b876-6db15882dbd5" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget0a9a1b48-f89e-4ef2-b876-6db15882dbd5" class="widget widgetGraphicLinks skin80 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid1 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<ul class="semanticList">
+					<!--
+
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/" target="_self" class="fancyButton fancyButton516 " >
+		<span>
+			<span><span class="text"><br></span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton516.fancyButton:link,.fancyButton516.fancyButton:visited, .fancyButton516div.fancyButton{
+	background-repeat: no-repeat;
+	background-position: left top;
+}
+.fancyButton516.fancyButton:hover,.fancyButton516.fancyButton:focus,.fancyButton516.fancyButton:active,.fancyButton516.fancyButton.hover{
+	background-repeat: no-repeat;
+	background-position: left top;
+}
+.fancyButton516.fancyButton:link > span,.fancyButton516.fancyButton:visited > span, .fancyButton516div.fancyButton > span{
+}
+.fancyButton516.fancyButton:hover > span,.fancyButton516.fancyButton:focus > span,.fancyButton516.fancyButton:active > span,.fancyButton516.fancyButton.hover > span{
+}
+.fancyButton516.fancyButton .text{
+	color: rgba(255, 255, 255, 0);
+	padding-top: 30px;
+	padding-bottom: 30px;
+	text-decoration: none;
+	padding-top: 30px;
+	padding-bottom: 30px;
+	background-image: url('/ImageRepository/Document?documentID=9881');
+	background-repeat: no-repeat;
+	background-position: center center;
+transition:all .3s ease-in-out;
+}
+.fancyButton516.fancyButton:hover .text,.fancyButton516.fancyButton:focus .text,.fancyButton516.fancyButton:active .text,.fancyButton516.fancyButton.hover .text{
+	text-decoration: none;
+	background-image: url('/ImageRepository/Document?documentID=9882');
+	background-repeat: no-repeat;
+	background-position: center center;
+
+
+}
+</style>
+
+ </li><!--
+				-->
+				</ul>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div><nav data-cpRole="nav" id="mainNav" class="siteNav mainNav" role="navigation">
+<ol id="mainNavMenu" data-parent="1228" class="rootNavMenu" role="menu"><!--
+--><li id="MainItem852" class="topMenuItem" role="none" data-pageid="852" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem"  aria-haspopup=true aria-expanded='false' aria-controls="mainNavMegaMenu852" id = "mainNavDivisions" class="navMainItem mainNavItem mainNavItem1 " href="/852/Divisions" target = "_self" >   Divisions  </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem853" class="topMenuItem" role="none" data-pageid="853" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem"  aria-haspopup=true aria-expanded='false' aria-controls="mainNavMegaMenu853" id = "mainNavServices" class="navMainItem mainNavItem mainNavItem2 " href="/853/Services" target = "_self" >   Services  </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem855" class="topMenuItem" role="none" data-pageid="855" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem"  aria-haspopup=true aria-expanded='false' aria-controls="mainNavMegaMenu855" id = "mainNavHowDoI" class="navMainItem mainNavItem mainNavItem3 " href="/855/How-Do-I" target = "_self" >   How Do I...  </a>			<!--
+			--><!--
+			--></li><!---->
+</ol>
+
+
+	<script type="text/javascript">
+		(function () {
+			function setupMenu() {
+				const menuID = 'mainNavMenu';
+				const menuType = MAIN_MENU;
+
+				//setup menu manager properties for main menu
+				if (!menuManager.mobileMainNav && true)
+					menuManager.adjustMainItemsWidth('#' + menuID);
+				menuManager.isMainMenuEditable = false;
+				menuManager.mainMenuMaxSubMenuLevels = 4;
+				menuManager.setMOMMode(2, menuType);
+
+				//Init main menu
+				const setupDraggable = menuManager.isMainMenuEditable;
+				const urlToGetHiddenMenus = '/Pages/MenuMain/HiddenMainSubMenus?pageID=1228&moduleID=&themeID=25&menuContainerID=mainNav';
+
+				menuManager.setupMenu(menuID, 'mainNav', menuType, setupDraggable, urlToGetHiddenMenus);
+				menuManager.mainMenuInit = true;
+				menuManager.mainMenuTextResizer = true;
+				if (1.00 > 0)
+					menuManager.mainMenuTextResizerRatio = 1.00;
+				if (window.isResponsiveEnabled)
+					menuManager.mainMenuReady.resolve();
+
+			}
+
+			if (document.readyState === "complete"
+				|| document.readyState === "loaded"
+				|| document.readyState === "interactive") {
+				setupMenu();
+				return;
+			}
+
+			document.addEventListener("DOMContentLoaded", setupMenu);
+		})();
+	</script>
+
+
+<aside data-cpRole="megaMenu" id="megaMenu" class="megaMenu" style="display: none;"><input type="hidden" id="megaMenuPopupDirection" value="0"><input type="hidden" id="megaMenuWidthReference" value="1"><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu852" class="contentTop mainNavMegaMenu megaMenuContainer pageID_852 hidden" data-orientation="horizontal">	<div id="cc21d1cf08-829e-4059-b3bc-5d4e86559200" data-containerid="21d1cf08-829e-4059-b3bc-5d4e86559200" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu853" class="contentTop mainNavMegaMenu megaMenuContainer pageID_853 hidden" data-orientation="horizontal">	<div id="cce0ea8836-be9c-4055-be46-841ca1e57759" data-containerid="e0ea8836-be9c-4055-be46-841ca1e57759" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu855" class="contentTop mainNavMegaMenu megaMenuContainer pageID_855 hidden" data-orientation="horizontal">	<div id="cce87e9303-7e7e-4c4d-a1ec-44e19dc3b16f" data-containerid="e87e9303-7e7e-4c4d-a1ec-44e19dc3b16f" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside></aside></nav><div data-cpRole="contentContainer" id="searchTS">	<div id="cc51e6cd24-9af5-459a-a80a-42041e8bcaaf" data-containerid="51e6cd24-9af5-459a-a80a-42041e8bcaaf" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="3617df97-45e6-4a8d-8492-f92a61d807a2">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id0bc75ea2-ed6b-453c-8f3a-42d8cf7a2492" style="" data-widgetcontainerid="0bc75ea2-ed6b-453c-8f3a-42d8cf7a2492">	
+<div data-widget-id="24694d30-4702-485e-b82a-f77d74bcb7b5" data-widget-controller-path="/Layout/WidgetSearch">
+	
+	<script defer type="text/javascript" src="/Common/Controls/jquery-ui-1.14.1/jquery-ui.min.js"></script>
+	<script defer src="/Areas/Layout/Assets/Scripts/Search.js" type="text/javascript"></script>
+	<script defer type="text/javascript">
+
+		$(document).ready(function () {
+			try {
+				$(".widgetSearchButton.widgetSearchButton24694d30-4702-485e-b82a-f77d74bcb7b5").click(function (e) {
+				e.preventDefault();
+					if (false||$("#ysnSearchOnlyDept24694d30-4702-485e-b82a-f77d74bcb7b5").is(':checked'))
+					{
+						doWidgetSearch($(this).siblings(".widgetSearchBox").val(), Number(0));
+					}
+					else {
+						doWidgetSearch($(this).siblings(".widgetSearchBox").val(), 0);
+					}
+			});
+			$("#searchField24694d30-4702-485e-b82a-f77d74bcb7b5").keypress(function (e) {
+				if (window.clipboardData) {
+					if (e.keyCode === 13) {
+						if ($("#ysnSearchOnlyDept24694d30-4702-485e-b82a-f77d74bcb7b5").is(':checked') || false) {
+								doWidgetSearch($(this).val(), Number(0));
+							} else {
+								doWidgetSearch($(this).val(), 0);
+							}
+						return false;
+					}
+				} else {
+					if (e.which === 13) {
+						if ($("#ysnSearchOnlyDept24694d30-4702-485e-b82a-f77d74bcb7b5").is(':checked') || false) {
+								doWidgetSearch($(this).val(), Number(0));
+							} else {
+								doWidgetSearch($(this).val(), 0);
+							}
+						return false;
+					}
+				}
+				return true;
+			});
+
+				if (true) {
+					var currentRequest = null;
+					var $searchField = $("#searchField24694d30-4702-485e-b82a-f77d74bcb7b5").autocomplete({
+						source: function (request, response) {
+							currentRequest = $.ajax({
+								url: '/Search/AutoComplete' + ($("#ysnSearchOnlyDept24694d30-4702-485e-b82a-f77d74bcb7b5").is(':checked') || false? '?departmentId=0' : ''),
+								dataType: "json",
+								timeout: 10000,
+								beforeSend: function () {
+									if (currentRequest != null) {
+										currentRequest.abort();
+									}
+								},
+								data:
+								{
+									term: request.term,
+								},
+								success: function (data) {
+									response(data);
+									$('.autoCompleteError').remove();
+								},
+								error: function (xmlhttprequest, textstatus, message) {
+									if (textstatus === "timeout") {
+										if ($("#searchField24694d30-4702-485e-b82a-f77d74bcb7b5").siblings('.autoCompleteError').length == 0)
+											$('<span class="autoCompleteError"><p class="alert error">Search autocomplete is currently not responding. Please try again later.</p></span>').insertAfter($("#searchField24694d30-4702-485e-b82a-f77d74bcb7b5"));
+									}
+								}
+							});
+						},
+						html: true,
+						delay: 500,
+						select: function (event, ui) {
+							$(this).val(ui.item.value);
+							$(this).next().click();
+						}
+					});
+
+					$searchField.data("ui-autocomplete")._renderItem = function (ul, item) {
+						return $("<li class=\"itemList\"></li>")
+							.data("ui-autocomplete-item", item)
+							.append("<a>" + item.label + "</a>")
+							.appendTo(ul);
+					};
+}
+}
+			catch(e) {} //we're going to eat this error. Autocomplete won't work but we dont wan't to break anything else on the page.
+		});
+	</script>
+
+	<section id="widgetPreviewSearch" class="widget widgetSearch skin80 widgetOptionSet43" style="display: block;" aria-label="Search">
+				<!-- For the button right and inside -->
+		<div class="widgetBody buttonRightInside">
+			<input class="widgetSearchBox widgetSearchBox24694d30-4702-485e-b82a-f77d74bcb7b5" cp5ph="true" id="searchField24694d30-4702-485e-b82a-f77d74bcb7b5" name="searchField" onchange="searchBtnApplyQuery();" placeholder="Search…" type="text" value="" />
+						<a href="/Search/Results" id="btnSearchIcon" class="widgetSearchButton widgetSearchButton24694d30-4702-485e-b82a-f77d74bcb7b5" role="button"><img alt="Search" class="imageHover" data-hover="/ImageRepository/Document?documentID=9865" data-image="/ImageRepository/Document?documentID=9864" src="/ImageRepository/Document?documentID=9864" /></a>
+
+			<label class="searchLabel" aria-hidden="true" for="searchField24694d30-4702-485e-b82a-f77d74bcb7b5">Search</label>
+		</div>
+
+	</section>
+
+
+<style scoped>
+	  
+		.widgetSearch ::-webkit-input-placeholder {
+		color: #FFFFFF;
+	  }
+		.widgetSearch :-moz-placeholder { /* Firefox 18- */
+	   color: #FFFFFF;
+	}
+		.widgetSearch ::-moz-placeholder {  /* Firefox 19+ */
+	   color: #FFFFFF;
+	}
+	.widgetSearch :-ms-input-placeholder {
+	   color: #FFFFFF;
+	}
+	
+
+	.widgetSearch .widgetBody .widgetSearchBox24694d30-4702-485e-b82a-f77d74bcb7b5
+	{
+		color: #FFFFFF;
+		height:62px;
+background:#052C89;
+padding:0 65px 0 24px;
+font-family:Raleway;
+font-weight:600;
+border: 2px solid #FDE092;
+border-radius: 32px;
+	}
+	.widgetSearch .widgetBody .widgetSearchButton24694d30-4702-485e-b82a-f77d74bcb7b5
+	{
+		
+	}
+	.widgetSearch .widgetSearch-onlyDept24694d30-4702-485e-b82a-f77d74bcb7b5
+	{
+		display: inline-block;
+		color: #333;
+		
+		
+		 padding-top: 10px;
+	}
+	#ysnSearchOnlyDept24694d30-4702-485e-b82a-f77d74bcb7b5
+	{
+		position: relative;
+		top: .125em;
+	}
+
+</style>
+
+<link rel="stylesheet" href="/Common/Controls/jquery-ui-1.14.1/jquery-ui.min.css">
+<link rel="stylesheet" href="/Common/Controls/jquery-ui-1.14.1/jquery-ui.theme.min.css">
+
+
+
+<script type="text/javascript">
+	//Updates search icons href to have the correct queryString
+	function searchBtnApplyQuery() {
+		document.getElementById("btnSearchIcon").href = "/Search?searchPhrase=" + document.getElementById("searchField24694d30-4702-485e-b82a-f77d74bcb7b5").value;
+	}
+	</script>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</header><!-- Banner --><div data-cpRole="structuralContainer" id="bannerContainerTS" class="noOverflowTS">
+<div data-cpRole="banner" id="banner1"><div data-cpRole="structuralContainer" id="bannerSizingTS">
+<div data-cpRole="structuralContainer" id="bannerSearchTS">
+<div class="siteWrap8"><div data-cpRole="contentContainer" id="socialsTS">	<div id="ccd1ee8e07-2607-429e-be82-e202d010bf86" data-containerid="d1ee8e07-2607-429e-be82-e202d010bf86" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="30">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="24e61ab0-11af-4598-8ae0-4a20a5c700db">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id8205d842-6fc7-40a8-97de-2f3979f33152" style="" data-widgetcontainerid="8205d842-6fc7-40a8-97de-2f3979f33152">	
+<div data-widget-id="cbb7435e-7a30-4402-9da1-35a11963bfc2" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgetcbb7435e-7a30-4402-9da1-35a11963bfc2" class="widget widgetGraphicLinks skin91 widgetOptionSet44 wide" data-elementqueryclasses='{"wide-narrow":"min-width:1em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid1 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+					<ul class="semanticList">
+						<!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/facebook" target="_self" aria-label="Facebook">
+
+<img src="/ImageRepository/Document?documentID=9876" 
+     class="graphicButtonLink" alt="Facebook" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9876'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9876'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9876'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9876'"> 
+</a></li><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="https://twitter.com/dalycitygov" target="_self" aria-label="X-black">
+
+<img src="/ImageRepository/Document?documentID=9879" 
+     class="graphicButtonLink" alt="X-black" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9879'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9879'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9879'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9879'"> 
+</a></li><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="https://www.instagram.com/dalycitygov" target="_self" aria-label="Instagram">
+
+<img src="/ImageRepository/Document?documentID=9877" 
+     class="graphicButtonLink" alt="Instagram" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9877'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9877'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9877'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9877'"> 
+</a></li><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/youtube" target="_self" aria-label="YouTube">
+
+<img src="/ImageRepository/Document?documentID=9880" 
+     class="graphicButtonLink" alt="YouTube" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9880'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9880'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9880'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9880'"> 
+</a></li><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="https://nextdoor.com/agency-detail/ca/daly-city/city-of-daly-city" target="_self" aria-label="Nextdoor">
+
+<img src="/ImageRepository/Document?documentID=9878" 
+     class="graphicButtonLink" alt="Nextdoor" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9878'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9878'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9878'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9878'"> 
+</a></li><!--
+					-->
+					</ul>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div>
+</div>
+
+
+
+
+		<div id="bannerImagesJSON190" class="hidden"></div>
+		<div id="bannerSlideshowControls_banner1" class="bannerSlideshowControlsNew none " style="display:none">
+			<a id="arrowPrev_banner1" tabindex="0" class="arrowNew prev" aria-label="Banner Arrow Previous"><svg style=" " class=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconSlideshowArrowLeft"></use></svg></a>
+			<a id="arrowNext_banner1" tabindex="0" class="arrowNew next" aria-label="Banner Arrow Next"><svg style=" " class=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconSlideshowArrowRight"></use></svg></a>
+		</div>
+			<script type="text/javascript">
+				$(window).on("load", function () {
+					$.when(window.Pages.rwdSetupComplete)
+						.done(function () {
+							renderExternalBannerSlideshow('banner1',
+								{"BannerOptionID":190,"ThemeID":25,"SlotName":"banner1","Name":"Default - Eco Dev","IsDefault":false,"BannerMode":2,"SlideShowSlideTiming":"5","SlideshowTransition":0,"SlideShowTransitionTiming":null,"ImageScale":true,"ImageAlignment":1,"ImageScroll":true,"MuteSound":true,"VideoType":0,"Status":40,"SlideshowControlsPosition":0,"SlideshowControlsAlignment":0,"SlideshowBannerControlsColorScheme":0,"DisplayVideoPauseButton":false,"VideoPauseButtonAlignment":1,"VideoPauseButtonControlsAlignment":0,"VideoPauseButtonStyle":"#FFFFFF","VideoPauseButtonBackgroundStyle":"#000000","VideoPauseButtonAlignmentClass":"alignRight viewport","DisplaySlideshowPauseButton":false,"SlideshowControlsColor":"#FFFFFF","SlideshowControlsBackgroundColor":"#000000","SlideshowPauseButtonClass":"isHidden","BannerImages":[{"BannerImageID":297,"BannerOptionID":190,"FileName":"/ImageRepository/Document?documentID=10953","Height":400,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":1,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""},{"BannerImageID":298,"BannerOptionID":190,"FileName":"/ImageRepository/Document?documentID=10952","Height":400,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":2,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""},{"BannerImageID":299,"BannerOptionID":190,"FileName":"/ImageRepository/Document?documentID=10951","Height":400,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":3,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""},{"BannerImageID":300,"BannerOptionID":190,"FileName":"/ImageRepository/Document?documentID=10950","Height":400,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":4,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""}],"BannerVideos":[],"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/"},
+								'/App_Themes/2024 - Interior/Images/',
+								'Rotating');
+						});
+				});
+			</script>
+
+</div>
+</div><!-- Content container --><div data-cpRole="structuralContainer" id="mainContainerTS">
+<div class="siteWrap4"><div data-cpRole="structuralContainer" id="mainWrapTS" class="mainWrap" role="main">
+<div data-cpRole="structuralContainer" id="siteSidebarTS" class="siteSidebar">
+<aside data-cpRole="contentContainer" id="sidebarContainer1TS">	<div id="cc2d70b146-09c8-4b8c-92cc-c4c3bef6310a" data-containerid="2d70b146-09c8-4b8c-92cc-c4c3bef6310a" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</aside><nav data-cpRole="nav" id="secondaryNav" class="siteNav secondaryNav">
+
+
+
+
+
+	<ol role="menu" id="secondaryMenusecondaryNav" data-parent="263" class="rootNavMenu accordionNav">
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem269" data-pageid="269">
+		<div class="accordionNavItem">
+			<a href="/269/Building-Maintenance-Permits" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Building Maintenance Permits</a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem266" data-pageid="266">
+		<div class="accordionNavItem">
+			<a href="/266/Permits-Involving-Plans" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Permits Involving Plans</a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem267" data-pageid="267">
+		<div class="accordionNavItem">
+			<a href="/267/Residential-Requirements-Report-3R" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Residential Requirements Report (3R)</a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem1093" data-pageid="1093">
+		<div class="accordionNavItem">
+			<a href="/1093/Mobilehome-Parks-Program" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Mobilehome Parks Program </a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem1102" data-pageid="1102">
+		<div class="accordionNavItem">
+			<a href="/1102/Electric-Vehicle-Charging-Station-Review" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Electric Vehicle Charging Station Review Process </a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem1157" data-pageid="1157">
+		<div class="accordionNavItem">
+			<a href="/1157/SolarApp" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">SolarApp+</a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem1166" data-pageid="1166">
+		<div class="accordionNavItem">
+			<a href="/1166/Home-Occupation-Permit" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Home Occupation Permit</a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem1200" data-pageid="1200">
+		<div class="accordionNavItem">
+			<a href="/1200/ECD-Customer-Satisfaction-Survey" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem"> ECD Customer Satisfaction Survey</a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem1208" data-pageid="1208">
+		<div class="accordionNavItem">
+			<a href="https://www.dalycity.org/1176/Owner-Builder-Permits" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Owner Builder Permits </a>
+		</div>
+			</li>
+	<li class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem1313" data-pageid="1313">
+		<div class="accordionNavItem">
+			<a href="/259/Inspections" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Inspections</a>
+		</div>
+			</li>
+
+	</ol>
+
+
+	<script type="text/javascript">
+		window.addEventListener('load', function () {
+			//setup menu manager properties for secondary menu
+			menuManager.isSideMenuEditable = false;
+			menuManager.sideMenuMaxSubMenuLevels = 4;
+			menuManager.sideMenuHasCustomLinks = false;
+		});
+	</script>
+
+	<script type="text/javascript">
+		window.addEventListener('load', function () {
+			$('*[id^="SideItem"]').each(function () {
+				var ids = $('[id="' + this.id + '"]');
+				if (ids.length > 1)
+					$.each(ids, function (index, value) {
+						value.id = value.id + '_' + index;
+					});
+			});
+
+			$('.hasAccordionChildren .openAccordionNav').click(function (e) {
+				e.preventDefault();
+				showHideAccordionMenuForSecondaryNav($(this));
+			});
+
+			$("#secondaryNav .grippy").each(function () {
+				menuManager.setupDraggableElement($(this), SIDE_MENU, '#secondaryNav');
+			});
+
+			$("#secondaryNav li").each(function () {
+				menuManager.setupDroppableAccordionElement($(this), SIDE_MENU);
+			});
+		});
+	</script>
+
+
+
+</nav><aside data-cpRole="contentContainer" id="sidebarContainer2TS">	<div id="cce4e320d1-5350-4898-af68-ed6439dee4e3" data-containerid="e4e320d1-5350-4898-af68-ed6439dee4e3" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</aside>
+</div><div data-cpRole="structuralContainer" id="outerContentWrapTS" class="outerContentWrap">
+<div data-cpRole="structuralContainer" id="contentWrapTS" class="contentWrap">
+<div data-cpRole="breadCrumbs" id="breadCrumbs" class="breadCrumbContainer">		<ol class="semanticList breadCrumbs">
+			<li><a class="breadCrumb" href="/">Home</a></li><li><a class="breadCrumb" href="/27/Government">Government</a></li><li><a class="breadCrumb" href="/149/Departments">Departments</a></li><li><a class="breadCrumb" href="/1228/Economic-Development">Economic Development</a></li><li><a class="breadCrumb" href="/852/Divisions">Divisions</a></li><li><a class="breadCrumb" href="/164/Building">Building</a></li><li><a class="breadCrumb" href="/263/Permits">Permits</a></li><li id="currentBCPage" data-pageid="267"><a href class="breadCrumb" aria-current="page">Residential Requirements Report (3R)</a></li>
+		</ol>
+
+	   
+    
+</div><div data-cpRole="mainContentContainer" id="moduleContent">
+	
+	<div id="page" class="moduleContentNew">
+		
+
+	<input id="hdnPageID" name="hdnPageID" type="hidden" value="267" />
+	<input id="hdnParentID" name="hdnParentID" type="hidden" value="263" />
+	<input id="hdnVersionID" name="hdnVersionID" type="hidden" value="1922" />
+	<input id="pageMenuTitle" name="pageMenuTitle" type="hidden" value="Residential Requirements Report (3R)" />
+	<input id="pageShowFeatureColumn" name="pageShowFeatureColumn" type="hidden" value="False" />
+	<input id="hdnIsLayoutPage" name="hdnIsLayoutPage" type="hidden" value="False" />
+	<input id="hdnPageStatus" name="hdnPageStatus" type="hidden" value="Published" />
+
+				<h1 id="versionHeadLine" class="headline">
+
+Residential Requirements Report (3R)		</h1>
+	
+		<div id="cc715e4e1a-36a9-466b-81c7-015c44a850f1" data-containerid="715e4e1a-36a9-466b-81c7-015c44a850f1" class="pageContent cpGrid cpGrid24"  >
+			
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="7e88f208-327b-4273-af5d-4ee334a911c6">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last idb413b036-786c-423e-90da-f1e9603556d0" style="" data-widgetcontainerid="b413b036-786c-423e-90da-f1e9603556d0">	
+<div class="widget editor pageStyles narrow" id="divEditorea7e3bc2-1073-4911-8eb7-fb7cf38ea872" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}'>
+	    <div class="fr-view">
+
+
+        <p id="isPasted"><strong>Daly City Municipal Code Section 15.44</strong> (Ordinance Number 992) requires an owner of residential property of three units or less to obtain a <strong>Residential Requirements Report (3R)</strong> prior to entering into an agreement of sale. The report shall be delivered to be buyer or transferee of the residential building prior to the consummation of the sale or exchange. The report is valid for six months from date of issuance.&nbsp;</p><p>The report includes a permit (only permits issued after January 1989 will be listed on the 3R), enforcement history, and zoning history of the property. It is a record of what the City has determined to be the legal use of the property. If there are rooms or other improvements which are not shown in the 3R report, it is likely they were constructed without permits.&nbsp;</p><p>Please note the 3R will not show non-permitted improvements.</p><h2 class="subhead1">Requesting your 3R</h2><p><a href="https://dalycityca-energovpub.tylerhost.net/apps/selfservice#/home" target="_blank" rel="noopener">Visit our online portal&nbsp;</a>to apply for your 3R. A validated copy of the the report will be returned by email within three working days of receipt. The report is valid for six months from the issuance date.</p><ul><li>Create an user account on our <a href="https://dalycityca-energovpub.tylerhost.net/apps/selfservice#/home" target="_blank" rel="noopener">customer self-service portal</a>.</li><li><a href="https://dalycityca-energovpub.tylerhost.net/apps/selfservice#/permit/apply/132/0/0" target="_blank" rel="noopener">Submit your 3R request</a> and the payment online.&nbsp;</li><li>Once the report is issued, you will be directed via email to download the report.</li></ul><h2 id="isPasted">Cost and Payment for the 3R</h2><p>Starting July 1, 2025, the cost of the 3R is $124, per the city&apos;s <a href="https://www.dalycity.org/435/Budgets-Financial-Reports" target="_blank" rel="noopener">master fee schedule</a>.&nbsp;</p><p>For more information of assistance, contact us at 650-991-8061 or 3r_reports@dalycity.org.</p><h2 id="isPasted">Quick Links</h2><ul><li><a href="https://dalycityca-energovpub.tylerhost.net/apps/selfservice#/home" target="_blank" rel="noopener">Customer Self-service Portal</a></li><li><a href="https://dalycityca-energovpub.tylerhost.net/apps/selfservice#/permit/apply/132/0/0" target="_blank" rel="noopener">Direct Link to Online 3R Application</a></li><li><a href="https://library.municode.com/CA/daly_city/codes/code_of_ordinances?nodeId=TIT15BUCO_CH15.44RERERE_15.44.030RERE" target="_blank" rel="noopener">Municipal Code Section 15.44</a></li></ul>
+    </div>
+
+<script type="text/javascript">
+	$(document).ready(function (e) {		
+	    renderSlideshowIfApplicable($('#divEditor' + 'ea7e3bc2-1073-4911-8eb7-fb7cf38ea872'));
+	});
+</script>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+		</div>
+
+	</div>
+
+	
+	<div class="newCP">
+
+	</div>
+</div>
+</div><aside data-cpRole="contentContainer" id="featureColumn" class="secondaryContent">	<div id="cc3b7ef9d0-fff9-409d-a5e9-48f3890485a4" data-containerid="3b7ef9d0-fff9-409d-a5e9-48f3890485a4" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</aside>
+</div>
+</div></div>
+</div><!-- GBs --><div data-cpRole="structuralContainer" id="gbsContainerTS" class="fixedBottomTS">
+<div class="siteWrap8"><div data-cpRole="contentContainer" id="gbsTS">	<div id="cc97026edd-5165-4384-8e92-cba3d7061d4b" data-containerid="97026edd-5165-4384-8e92-cba3d7061d4b" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="54">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col8 first" style="" data-widgetcontainerid="bcbcbd1c-8a0b-49cc-830c-57a18951a87c">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col8 first last id38d2e556-4f0b-4219-bda8-d12364fb8928" style="" data-widgetcontainerid="38d2e556-4f0b-4219-bda8-d12364fb8928">	
+<div data-widget-id="ce74cdbd-de41-4058-b8d3-9e8383d35fb2" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgetce74cdbd-de41-4058-b8d3-9e8383d35fb2" class="widget widgetGraphicLinks skin82 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<div class="row   wide">
+					<!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/35/Business" target="_self" class="fancyButton fancyButton592 " >
+		<span>
+			<span><span class="text">Business</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton592.fancyButton:link,.fancyButton592.fancyButton:visited, .fancyButton592div.fancyButton{
+	background-color: rgb(5, 44, 137);
+	background-repeat: no-repeat;
+	background-position: left center;
+	border-top: 2px None rgba(224, 170, 45, 0);
+	border-left: 2px None rgba(224, 170, 45, 0);
+	border-right: 2px None rgba(224, 170, 45, 0);
+	border-bottom: 2px None rgba(224, 170, 45, 0);
+border-radius: 34px;
+min-height:68px;
+display:flex;
+transition:all .3s ease-in-out;
+position:relative;
+z-index:0;
+align-items:center;
+}
+.fancyButton592 > span{
+width:100%;
+height:100%;
+}
+.fancyButton592>span>span{
+min-height:68px;
+}
+.fancyButton592.fancyButton:hover,.fancyButton592.fancyButton:focus,.fancyButton592.fancyButton:active,.fancyButton592.fancyButton.hover{
+	background-color: rgb(3, 21, 62);
+	background-repeat: no-repeat;
+	background-position: left top;
+	border-top: 2px None rgb(253, 224, 146);
+	border-left: 2px None rgb(253, 224, 146);
+	border-right: 2px None rgb(253, 224, 146);
+	border-bottom: 2px None rgb(253, 224, 146);
+}
+.fancyButton592.fancyButton:link > span,.fancyButton592.fancyButton:visited > span, .fancyButton592div.fancyButton > span{
+}
+.fancyButton592.fancyButton:hover > span,.fancyButton592.fancyButton:focus > span,.fancyButton592.fancyButton:active > span,.fancyButton592.fancyButton.hover > span{
+}
+.fancyButton592.fancyButton .text{
+	color: rgb(255, 255, 255);
+	font-size: 1.1em;
+	font-family: "Raleway";
+	text-align: left;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10973');
+	background-repeat: no-repeat;
+	background-position: 10px  center;
+	border-top: 2px solid rgba(224, 170, 45, 0);
+	border-left: 2px solid rgba(224, 170, 45, 0);
+	border-right: 2px solid rgba(224, 170, 45, 0);
+	border-bottom: 2px solid rgba(224, 170, 45, 0);
+border-radius: 34px;
+transition:all .3s ease-in-out;
+line-height:1.4;
+position:relative;
+}
+.fancyButton592 .text::after{ 
+position:absolute;
+transition:all .3s ease-in-out;
+content:"";
+width:2px;
+height:36px;
+bottom:50%;
+left:62px;
+transform:translateY(50%);
+background:#FDE092;
+}
+.fancyButton592:hover .text::after,
+.fancyButton592:focus .text::after,
+.fancyButton592:active .text::after{
+height:48px;
+
+
+}
+.fancyButton592.fancyButton:hover .text,.fancyButton592.fancyButton:focus .text,.fancyButton592.fancyButton:active .text,.fancyButton592.fancyButton.hover .text{
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	background-repeat: no-repeat;
+	border-top: 2px solid rgb(253, 224, 146);
+	border-left: 2px solid rgb(253, 224, 146);
+	border-right: 2px solid rgb(253, 224, 146);
+	border-bottom: 2px solid rgb(253, 224, 146);
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/208/Planning" target="_self" class="fancyButton fancyButton601 " >
+		<span>
+			<span><span class="text">Development</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton601.fancyButton:link,.fancyButton601.fancyButton:visited, .fancyButton601div.fancyButton{
+	background-color: rgb(5, 44, 137);
+	background-repeat: no-repeat;
+	background-position: left center;
+	border-top: 2px None rgba(224, 170, 45, 0);
+	border-left: 2px None rgba(224, 170, 45, 0);
+	border-right: 2px None rgba(224, 170, 45, 0);
+	border-bottom: 2px None rgba(224, 170, 45, 0);
+border-radius: 34px;
+min-height:68px;
+display:flex;
+transition:all .3s ease-in-out;
+position:relative;
+z-index:0;
+align-items:center;
+}
+.fancyButton601 > span{
+width:100%;
+height:100%;
+}
+.fancyButton601>span>span{
+min-height:68px;
+}
+.fancyButton601.fancyButton:hover,.fancyButton601.fancyButton:focus,.fancyButton601.fancyButton:active,.fancyButton601.fancyButton.hover{
+	background-color: rgb(5, 44, 137);
+	background-repeat: no-repeat;
+	background-position: left top;
+	border-top: 2px None rgb(253, 224, 146);
+	border-left: 2px None rgb(253, 224, 146);
+	border-right: 2px None rgb(253, 224, 146);
+	border-bottom: 2px None rgb(253, 224, 146);
+}
+.fancyButton601.fancyButton:link > span,.fancyButton601.fancyButton:visited > span, .fancyButton601div.fancyButton > span{
+}
+.fancyButton601.fancyButton:hover > span,.fancyButton601.fancyButton:focus > span,.fancyButton601.fancyButton:active > span,.fancyButton601.fancyButton.hover > span{
+}
+.fancyButton601.fancyButton .text{
+	color: rgb(255, 255, 255);
+	font-size: 1.1em;
+	font-family: "Raleway";
+	text-align: left;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10975');
+	background-repeat: no-repeat;
+	background-position: 10px  center;
+	border-top: 2px solid rgba(224, 170, 45, 0);
+	border-left: 2px solid rgba(224, 170, 45, 0);
+	border-right: 2px solid rgba(224, 170, 45, 0);
+	border-bottom: 2px solid rgba(224, 170, 45, 0);
+border-radius: 34px;
+transition:all .3s ease-in-out;
+line-height:1.4;
+position:relative;
+}
+.fancyButton601 .text::after{ 
+position:absolute;
+transition:all .3s ease-in-out;
+content:"";
+width:2px;
+height:36px;
+bottom:50%;
+left:62px;
+transform:translateY(50%);
+background:#FDE092;
+}
+.fancyButton601:hover .text::after,
+.fancyButton601:focus .text::after,
+.fancyButton601:active .text::after{
+height:48px;
+
+
+}
+.fancyButton601.fancyButton:hover .text,.fancyButton601.fancyButton:focus .text,.fancyButton601.fancyButton:active .text,.fancyButton601.fancyButton.hover .text{
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	background-repeat: no-repeat;
+	border-top: 2px solid rgb(253, 224, 146);
+	border-left: 2px solid rgb(253, 224, 146);
+	border-right: 2px solid rgb(253, 224, 146);
+	border-bottom: 2px solid rgb(253, 224, 146);
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--				-->
+				</div>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col8" style="" data-widgetcontainerid="300a6bca-922e-4d7d-a692-8d1a77ecbc5d">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col8 first last id62bfa7a1-647c-478f-9d15-d54d9e7ece95" style="" data-widgetcontainerid="62bfa7a1-647c-478f-9d15-d54d9e7ece95">	
+<div data-widget-id="0c3ca067-12a7-4735-b107-e44fe568ff16" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget0c3ca067-12a7-4735-b107-e44fe568ff16" class="widget widgetGraphicLinks skin82 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<div class="row   wide">
+					<!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/263/Permits" target="_self" class="fancyButton fancyButton602 " >
+		<span>
+			<span><span class="text">Permits</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton602.fancyButton:link,.fancyButton602.fancyButton:visited, .fancyButton602div.fancyButton{
+	background-color: rgb(5, 44, 137);
+	background-repeat: no-repeat;
+	background-position: left center;
+	border-top: 2px None rgba(224, 170, 45, 0);
+	border-left: 2px None rgba(224, 170, 45, 0);
+	border-right: 2px None rgba(224, 170, 45, 0);
+	border-bottom: 2px None rgba(224, 170, 45, 0);
+border-radius: 34px;
+min-height:68px;
+display:flex;
+transition:all .3s ease-in-out;
+position:relative;
+z-index:0;
+align-items:center;
+}
+.fancyButton602 > span{
+width:100%;
+height:100%;
+}
+.fancyButton602>span>span{
+min-height:68px;
+}
+.fancyButton602.fancyButton:hover,.fancyButton602.fancyButton:focus,.fancyButton602.fancyButton:active,.fancyButton602.fancyButton.hover{
+	background-color: rgb(3, 21, 62);
+	background-repeat: no-repeat;
+	background-position: left top;
+	border-top: 2px None rgb(253, 224, 146);
+	border-left: 2px None rgb(253, 224, 146);
+	border-right: 2px None rgb(253, 224, 146);
+	border-bottom: 2px None rgb(253, 224, 146);
+}
+.fancyButton602.fancyButton:link > span,.fancyButton602.fancyButton:visited > span, .fancyButton602div.fancyButton > span{
+}
+.fancyButton602.fancyButton:hover > span,.fancyButton602.fancyButton:focus > span,.fancyButton602.fancyButton:active > span,.fancyButton602.fancyButton.hover > span{
+}
+.fancyButton602.fancyButton .text{
+	color: rgb(255, 255, 255);
+	font-size: 1.1em;
+	font-family: "Raleway";
+	text-align: left;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10978');
+	background-repeat: no-repeat;
+	background-position: 10px  center;
+	border-top: 2px solid rgba(224, 170, 45, 0);
+	border-left: 2px solid rgba(224, 170, 45, 0);
+	border-right: 2px solid rgba(224, 170, 45, 0);
+	border-bottom: 2px solid rgba(224, 170, 45, 0);
+border-radius: 34px;
+transition:all .3s ease-in-out;
+line-height:1.4;
+position:relative;
+}
+.fancyButton602 .text::after{ 
+position:absolute;
+transition:all .3s ease-in-out;
+content:"";
+width:2px;
+height:36px;
+bottom:50%;
+left:62px;
+transform:translateY(50%);
+background:#FDE092;
+}
+.fancyButton602:hover .text::after,
+.fancyButton602:focus .text::after,
+.fancyButton602:active .text::after{
+height:48px;
+
+
+}
+.fancyButton602.fancyButton:hover .text,.fancyButton602.fancyButton:focus .text,.fancyButton602.fancyButton:active .text,.fancyButton602.fancyButton.hover .text{
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	background-repeat: no-repeat;
+	border-top: 2px solid rgb(253, 224, 146);
+	border-left: 2px solid rgb(253, 224, 146);
+	border-right: 2px solid rgb(253, 224, 146);
+	border-bottom: 2px solid rgb(253, 224, 146);
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/249/Fee-Schedule" target="_self" class="fancyButton fancyButton603 " >
+		<span>
+			<span><span class="text">Fees</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton603.fancyButton:link,.fancyButton603.fancyButton:visited, .fancyButton603div.fancyButton{
+	background-color: rgb(5, 44, 137);
+	background-repeat: no-repeat;
+	background-position: left center;
+	border-top: 2px None rgba(224, 170, 45, 0);
+	border-left: 2px None rgba(224, 170, 45, 0);
+	border-right: 2px None rgba(224, 170, 45, 0);
+	border-bottom: 2px None rgba(224, 170, 45, 0);
+border-radius: 34px;
+min-height:68px;
+display:flex;
+transition:all .3s ease-in-out;
+position:relative;
+z-index:0;
+align-items:center;
+}
+.fancyButton603 > span{
+width:100%;
+height:100%;
+}
+.fancyButton603>span>span{
+min-height:68px;
+}
+.fancyButton603.fancyButton:hover,.fancyButton603.fancyButton:focus,.fancyButton603.fancyButton:active,.fancyButton603.fancyButton.hover{
+	background-color: rgb(5, 44, 137);
+	background-repeat: no-repeat;
+	background-position: left top;
+	border-top: 2px None rgb(253, 224, 146);
+	border-left: 2px None rgb(253, 224, 146);
+	border-right: 2px None rgb(253, 224, 146);
+	border-bottom: 2px None rgb(253, 224, 146);
+}
+.fancyButton603.fancyButton:link > span,.fancyButton603.fancyButton:visited > span, .fancyButton603div.fancyButton > span{
+}
+.fancyButton603.fancyButton:hover > span,.fancyButton603.fancyButton:focus > span,.fancyButton603.fancyButton:active > span,.fancyButton603.fancyButton.hover > span{
+}
+.fancyButton603.fancyButton .text{
+	color: rgb(255, 255, 255);
+	font-size: 1.1em;
+	font-family: "Raleway";
+	text-align: left;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10976');
+	background-repeat: no-repeat;
+	background-position: 10px  center;
+	border-top: 2px solid rgba(224, 170, 45, 0);
+	border-left: 2px solid rgba(224, 170, 45, 0);
+	border-right: 2px solid rgba(224, 170, 45, 0);
+	border-bottom: 2px solid rgba(224, 170, 45, 0);
+border-radius: 34px;
+transition:all .3s ease-in-out;
+line-height:1.4;
+position:relative;
+}
+.fancyButton603 .text::after{ 
+position:absolute;
+transition:all .3s ease-in-out;
+content:"";
+width:2px;
+height:36px;
+bottom:50%;
+left:62px;
+transform:translateY(50%);
+background:#FDE092;
+}
+.fancyButton603:hover .text::after,
+.fancyButton603:focus .text::after,
+.fancyButton603:active .text::after{
+height:48px;
+
+
+}
+.fancyButton603.fancyButton:hover .text,.fancyButton603.fancyButton:focus .text,.fancyButton603.fancyButton:active .text,.fancyButton603.fancyButton.hover .text{
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	background-repeat: no-repeat;
+	border-top: 2px solid rgb(253, 224, 146);
+	border-left: 2px solid rgb(253, 224, 146);
+	border-right: 2px solid rgb(253, 224, 146);
+	border-bottom: 2px solid rgb(253, 224, 146);
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--				-->
+				</div>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col8 last" style="" data-widgetcontainerid="bf125086-2d52-41da-819f-63b648f980d0">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col8 first last id563c791a-201b-4b43-b12f-4f705b644dfe" style="" data-widgetcontainerid="563c791a-201b-4b43-b12f-4f705b644dfe">	
+<div data-widget-id="bdaccb8d-24cb-49b9-8866-fd5606ec1cc6" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgetbdaccb8d-24cb-49b9-8866-fd5606ec1cc6" class="widget widgetGraphicLinks skin82 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<div class="row   wide">
+					<!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/258/Code-Enforcement" target="_self" class="fancyButton fancyButton604 " >
+		<span>
+			<span><span class="text">Code Enforcement</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton604.fancyButton:link,.fancyButton604.fancyButton:visited, .fancyButton604div.fancyButton{
+	background-color: rgb(5, 44, 137);
+	background-repeat: no-repeat;
+	background-position: left center;
+	border-top: 2px None rgba(224, 170, 45, 0);
+	border-left: 2px None rgba(224, 170, 45, 0);
+	border-right: 2px None rgba(224, 170, 45, 0);
+	border-bottom: 2px None rgba(224, 170, 45, 0);
+border-radius: 34px;
+min-height:68px;
+display:flex;
+transition:all .3s ease-in-out;
+position:relative;
+z-index:0;
+align-items:center;
+}
+.fancyButton604 > span{
+width:100%;
+height:100%;
+}
+.fancyButton604>span>span{
+min-height:68px;
+}
+.fancyButton604.fancyButton:hover,.fancyButton604.fancyButton:focus,.fancyButton604.fancyButton:active,.fancyButton604.fancyButton.hover{
+	background-color: rgb(3, 21, 62);
+	background-repeat: no-repeat;
+	background-position: left top;
+	border-top: 2px None rgb(253, 224, 146);
+	border-left: 2px None rgb(253, 224, 146);
+	border-right: 2px None rgb(253, 224, 146);
+	border-bottom: 2px None rgb(253, 224, 146);
+}
+.fancyButton604.fancyButton:link > span,.fancyButton604.fancyButton:visited > span, .fancyButton604div.fancyButton > span{
+}
+.fancyButton604.fancyButton:hover > span,.fancyButton604.fancyButton:focus > span,.fancyButton604.fancyButton:active > span,.fancyButton604.fancyButton.hover > span{
+}
+.fancyButton604.fancyButton .text{
+	color: rgb(255, 255, 255);
+	font-size: 1.1em;
+	font-family: "Raleway";
+	text-align: left;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10974');
+	background-repeat: no-repeat;
+	background-position: 10px  center;
+	border-top: 2px solid rgba(224, 170, 45, 0);
+	border-left: 2px solid rgba(224, 170, 45, 0);
+	border-right: 2px solid rgba(224, 170, 45, 0);
+	border-bottom: 2px solid rgba(224, 170, 45, 0);
+border-radius: 34px;
+transition:all .3s ease-in-out;
+line-height:1.4;
+position:relative;
+}
+.fancyButton604 .text::after{ 
+position:absolute;
+transition:all .3s ease-in-out;
+content:"";
+width:2px;
+height:36px;
+bottom:50%;
+left:62px;
+transform:translateY(50%);
+background:#FDE092;
+}
+.fancyButton604:hover .text::after,
+.fancyButton604:focus .text::after,
+.fancyButton604:active .text::after{
+height:48px;
+
+
+}
+.fancyButton604.fancyButton:hover .text,.fancyButton604.fancyButton:focus .text,.fancyButton604.fancyButton:active .text,.fancyButton604.fancyButton.hover .text{
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	background-repeat: no-repeat;
+	border-top: 2px solid rgb(253, 224, 146);
+	border-left: 2px solid rgb(253, 224, 146);
+	border-right: 2px solid rgb(253, 224, 146);
+	border-bottom: 2px solid rgb(253, 224, 146);
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/294/Housing-Community-Development" target="_self" class="fancyButton fancyButton605 " >
+		<span>
+			<span><span class="text">Housing</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton605.fancyButton:link,.fancyButton605.fancyButton:visited, .fancyButton605div.fancyButton{
+	background-color: rgb(5, 44, 137);
+	background-repeat: no-repeat;
+	background-position: left center;
+	border-top: 2px None rgba(224, 170, 45, 0);
+	border-left: 2px None rgba(224, 170, 45, 0);
+	border-right: 2px None rgba(224, 170, 45, 0);
+	border-bottom: 2px None rgba(224, 170, 45, 0);
+border-radius: 34px;
+min-height:68px;
+display:flex;
+transition:all .3s ease-in-out;
+position:relative;
+z-index:0;
+align-items:center;
+}
+.fancyButton605 > span{
+width:100%;
+height:100%;
+}
+.fancyButton605>span>span{
+min-height:68px;
+}
+.fancyButton605.fancyButton:hover,.fancyButton605.fancyButton:focus,.fancyButton605.fancyButton:active,.fancyButton605.fancyButton.hover{
+	background-color: rgb(3, 21, 62);
+	background-repeat: no-repeat;
+	background-position: left top;
+	border-top: 2px None rgb(253, 224, 146);
+	border-left: 2px None rgb(253, 224, 146);
+	border-right: 2px None rgb(253, 224, 146);
+	border-bottom: 2px None rgb(253, 224, 146);
+}
+.fancyButton605.fancyButton:link > span,.fancyButton605.fancyButton:visited > span, .fancyButton605div.fancyButton > span{
+}
+.fancyButton605.fancyButton:hover > span,.fancyButton605.fancyButton:focus > span,.fancyButton605.fancyButton:active > span,.fancyButton605.fancyButton.hover > span{
+}
+.fancyButton605.fancyButton .text{
+	color: rgb(255, 255, 255);
+	font-size: 1.1em;
+	font-family: "Raleway";
+	text-align: left;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 10px;
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10977');
+	background-repeat: no-repeat;
+	background-position: 10px  center;
+	border-top: 2px solid rgba(224, 170, 45, 0);
+	border-left: 2px solid rgba(224, 170, 45, 0);
+	border-right: 2px solid rgba(224, 170, 45, 0);
+	border-bottom: 2px solid rgba(224, 170, 45, 0);
+border-radius: 34px;
+transition:all .3s ease-in-out;
+line-height:1.4;
+position:relative;
+}
+.fancyButton605 .text::after{ 
+position:absolute;
+transition:all .3s ease-in-out;
+content:"";
+width:2px;
+height:36px;
+bottom:50%;
+left:62px;
+transform:translateY(50%);
+background:#FDE092;
+}
+.fancyButton605:hover .text::after,
+.fancyButton605:focus .text::after,
+.fancyButton605:active .text::after{
+height:48px;
+
+
+}
+.fancyButton605.fancyButton:hover .text,.fancyButton605.fancyButton:focus .text,.fancyButton605.fancyButton:active .text,.fancyButton605.fancyButton.hover .text{
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	background-repeat: no-repeat;
+	border-top: 2px solid rgb(253, 224, 146);
+	border-left: 2px solid rgb(253, 224, 146);
+	border-right: 2px solid rgb(253, 224, 146);
+	border-bottom: 2px solid rgb(253, 224, 146);
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--				-->
+				</div>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div><!-- Calendar/Carousel --><!-- <div data-cpRole="structuralContainer" id="homeContainer1">
+    <div class="siteWrap4">
+      <div data-cpRole="contentContainer" id="homeContent1a"></div>
+    </div>
+  </div> --><!-- Footer --><footer data-cpRole="structuralContainer" id="footerContainerTS">
+<div class="siteWrap4"><div data-cpRole="contentContainer" id="footerTS">	<div id="ccfcee0d16-ad5b-42a4-a837-feb26b93c5d6" data-containerid="fcee0d16-ad5b-42a4-a837-feb26b93c5d6" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="71">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col5 first" style="" data-widgetcontainerid="635667c2-79ff-42ce-99a7-93ecfb64a0b1">				
+	<div class="row nest first wide">
+	
+	<div class="inner col col5 first last ida003209e-e0b8-48e7-9b14-304bd4da25b6" style="" data-widgetcontainerid="a003209e-e0b8-48e7-9b14-304bd4da25b6">	
+    <div data-widget-id="49cedce6-735f-4745-9264-aecad00a63f4" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdv49cedce6-735f-4745-9264-aecad00a63f4" class="widget widgetInfoAdvanced skin80 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-label="Info Advanced">
+			<header class="widgetHeader" id="header49cedce6-735f-4745-9264-aecad00a63f4">
+		<div class="">
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row autoWidths center wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<p><a href="/"><img src="/ImageRepository/Document?documentId=9883" class="fr-dib" alt="Daly City California Homepage"></a></p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdv49cedce6-735f-4745-9264-aecad00a63f4 .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+	<div class="row nest last wide">
+	
+	<div class="inner col col5 first last id812a7658-d101-47b4-b33a-fbe7158828a0" style="" data-widgetcontainerid="812a7658-d101-47b4-b33a-fbe7158828a0">	
+<div data-widget-id="4e1adbe2-efb0-4b0e-8858-0d95632ef9c1" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget4e1adbe2-efb0-4b0e-8858-0d95632ef9c1" class="widget widgetGraphicLinks skin85 widgetOptionSet44 wide" data-elementqueryclasses='{"wide-narrow":"min-width:1em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid5 ">
+		<nav class="widgetGraphicLinksNav" aria-labelledby="GraphicLinkHeaderText">
+				<div class="row autoWidths center wide">
+					<!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/facebook" target="_self" aria-label="Facebook">
+
+<img src="/ImageRepository/Document?documentID=9876" 
+     class="graphicButtonLink" alt="Facebook" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9876'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9876'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9876'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9876'"> 
+</a></li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="https://twitter.com/dalycitygov" target="_self" aria-label="X-black">
+
+<img src="/ImageRepository/Document?documentID=9879" 
+     class="graphicButtonLink" alt="X-black" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9879'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9879'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9879'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9879'"> 
+</a></li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="https://www.instagram.com/dalycitygov" target="_self" aria-label="Instagram">
+
+<img src="/ImageRepository/Document?documentID=9877" 
+     class="graphicButtonLink" alt="Instagram" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9877'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9877'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9877'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9877'"> 
+</a></li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/youtube" target="_self" aria-label="YouTube">
+
+<img src="/ImageRepository/Document?documentID=9880" 
+     class="graphicButtonLink" alt="YouTube" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9880'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9880'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9880'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9880'"> 
+</a></li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="https://nextdoor.com/agency-detail/ca/daly-city/city-of-daly-city" target="_self" aria-label="Nextdoor">
+
+<img src="/ImageRepository/Document?documentID=9878" 
+     class="graphicButtonLink" alt="Nextdoor" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=9878'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=9878'"
+     onfocus="this.src='/ImageRepository/Document?documentID=9878'" 
+	onblur="this.src='/ImageRepository/Document?documentID=9878'"> 
+</a></li><!--
+--></ul></div><!--				-->
+				</div>
+			</nav>
+		</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="57bf183f-d30d-43c3-8138-3ab28d7c8790">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last idf725e0ab-0d1c-457a-8d1b-706ffc39978a" style="" data-widgetcontainerid="f725e0ab-0d1c-457a-8d1b-706ffc39978a">	
+
+<div class="widget widgetSpacer" id="6475a85f-41bf-46e1-8688-8c5c1ab83d5b"></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col5" style="" data-widgetcontainerid="301a2342-4f0e-4aca-a08b-0252b7612298">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col5 first last idf27fa5fc-cbc8-4522-90ee-58999929a76c" style="" data-widgetcontainerid="f27fa5fc-cbc8-4522-90ee-58999929a76c">	
+    <div data-widget-id="60dbe454-024a-405d-bcbf-dfc312f5200c" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdv60dbe454-024a-405d-bcbf-dfc312f5200c" class="widget widgetInfoAdvanced skin84 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="header60dbe454-024a-405d-bcbf-dfc312f5200c">
+			<header class="widgetHeader" id="header60dbe454-024a-405d-bcbf-dfc312f5200c">
+		<div class="">
+					<h3 >Contact Us</h3>
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row autoWidths center wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<p><strong>Daly City - City Hall</strong></p><p><br></p>
+</li>
+<li class="InfoAdvanced widgetItem fr-view">
+	<p>333 90th Street</p>
+</li>
+<li class="InfoAdvanced widgetItem fr-view">
+	<p>Daly City, CA 94015</p><p><br></p>
+</li>
+<li class="InfoAdvanced widgetItem fr-view">
+	<p>Phone: <a href="tel:6509918000">650-991-8000</a></p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdv60dbe454-024a-405d-bcbf-dfc312f5200c .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="12c64d4c-19d9-4e3c-9023-0ff896dfe36c">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last id196ebf02-082f-4932-951b-4a711b433b89" style="" data-widgetcontainerid="196ebf02-082f-4932-951b-4a711b433b89">	
+
+<div class="widget widgetSpacer" id="4651bf41-6c07-4e01-bf77-50a702c99c06"></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col6" style="" data-widgetcontainerid="35789600-6163-42d0-b87e-460e3b97e7c4">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col6 first last id431d2865-007c-405a-af2e-27f19dd93891" style="" data-widgetcontainerid="431d2865-007c-405a-af2e-27f19dd93891">	
+	<div data-widget-id="9beb80e7-d9ba-46a0-a100-90dfeb664403" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+
+
+
+	<section id="widgetQuicklink9beb80e7-d9ba-46a0-a100-90dfeb664403" class="widget widgetQuickLinks skin84 widgetOptionSet29 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeader9beb80e7-d9ba-46a0-a100-90dfeb664403">
+			<header class="widgetHeader" id="quickLinksHeader9beb80e7-d9ba-46a0-a100-90dfeb664403">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=16" >Quick Links</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/fognet" target="_self" >Fognet Sign In</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/758/Community-Services" target="_self" >Community Services</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/719/City-Profile" target="_self" >City Profile</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/753/City-Location-Maps" target="_self" >City Location & Maps</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="https://library.municode.com/ca/daly_city/ordinances/code_of_ordinances" target="_self" >Daly City Ordinances</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/934" target="_self" >Public Notices</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="8907fdb6-d205-4e8d-8e20-33615f2649ee">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last id00c5010e-e90b-4a41-8531-f8bc4e9c6d28" style="" data-widgetcontainerid="00c5010e-e90b-4a41-8531-f8bc4e9c6d28">	
+
+<div class="widget widgetSpacer" id="790d9253-51c7-49f0-9c76-a0808269569d"></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col5 last" style="" data-widgetcontainerid="8724d13a-fedb-4cef-81af-6ff1658197ca">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col5 first last idc90b574f-5d3f-4176-ad94-dae362936041" style="" data-widgetcontainerid="c90b574f-5d3f-4176-ad94-dae362936041">	
+	<div data-widget-id="a5c45bfa-949a-47a1-80dc-1285948e887d" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+
+
+
+	<section id="widgetQuicklinka5c45bfa-949a-47a1-80dc-1285948e887d" class="widget widgetQuickLinks skin84 widgetOptionSet29 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeadera5c45bfa-949a-47a1-80dc-1285948e887d">
+			<header class="widgetHeader" id="quickLinksHeadera5c45bfa-949a-47a1-80dc-1285948e887d">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=17" >Site Links</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/" target="_self" >Home</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/sitemap" target="_self" >Site Map</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/accessibility" target="_self" >Accessibility</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/copyright" target="_self" >Copyright Notices</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/privacy" target="_self" >Privacy Policy</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</footer><!-- Powered By --><div data-cpRole="structuralContainer" id="poweredByContainerTS">
+<div class="siteWrap4"><div data-cpRole="contentContainer" id="poweredByTS">	<div id="cc26840767-ef1a-4f15-9c0b-1c2cbf9d7bd2" data-containerid="26840767-ef1a-4f15-9c0b-1c2cbf9d7bd2" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="5f231b0b-2235-454f-80c9-d483f89f8182">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last idfd36bc7a-1f6f-417a-97d2-475cc71a6385" style="" data-widgetcontainerid="fd36bc7a-1f6f-417a-97d2-475cc71a6385">	
+ 
+	<div data-widget-id='c32139c4-0088-407d-95b2-966ebf07d9e1' data-moduleName="customHtml" id='widgetCustomHtmlc32139c4-0088-407d-95b2-966ebf07d9e1' class="widget widgetCustomHtml skin82 narrow" >
+	<div class="widgetBody pageStyles" id="widgetBodyc32139c4-0088-407d-95b2-966ebf07d9e1">
+		<div id="customHtmlc32139c4-0088-407d-95b2-966ebf07d9e1"><div><style>
+  /* CP icon */
+  .cpBylineIconTS {
+    color: #fff;
+  }
+  /* CP Text */
+  .cpBylineTextTS,
+  .cpBylineTextTS a:link {
+    color: #fff;
+  }
+
+  .cpBylineTS {
+    text-align: center;
+  }
+  
+  .cpBylineIconTS {
+    fill: currentColor;
+    width: 39px;
+    height: 26px;
+    display: inline;
+    vertical-align: middle;
+  }
+</style>
+
+<div class="widgetItem cpBylineTS">
+  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" class="cpBylineIconTS">
+    <path class="c" d="M73.4,23.2h-19v16.7h19c2.8,0,5,2.2,5,5c0,2.8-2.2,5-5,5h-19v28.4h5.5l11.3-11.7h2.2c11.9,0,21.6-9.7,21.6-21.6C95,33,85.3,23.2,73.4,23.2"></path>
+    <path class="p" d="M45.8,66.5H26.6C14.7,66.5,5,56.8,5,44.9C5,33,14.7,23.2,26.6,23.2h19.1v16.7H26.6c-2.8,0-5,2.2-5,5c0,2.8,2.2,5,5,5h19.1V66.5z"></path>
+  </svg>
+  <span class="cpBylineTextTS">Government Websites by <a href="https://connect.civicplus.com/referral">CivicPlus&reg;</a></span>
+</div>
+</div></div>
+	</div>
+	</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div>
+</div>
+
+            </div>
+        </div>
+    </div>
+
+<link href="/745732998.css" rel="stylesheet" type="text/css" />
+
+<div id="SplashMessageWrapper" class="cp-Splash-wrapper">
+	<div role="dialog" aria-labelledby="cp-Splash-title" aria-describedby="editorContentDesc" aria-modal="true" tabindex="-1" id="SplashMessage" class="hidden cp-Splash cp-Splash--modal is-open">
+		<div class="cp-Splash-header">
+			<h2 class="cp-Splash-title" id="cp-Splash-title">Loading</h2>
+			<button class="cp-Splash-Btn cp-Splash-close" aria-label="Close this modal" title="Close this window">
+				<svg id="iconClose" viewBox="0 0 25 25">
+					<polygon style="fill:currentcolor"
+							 points="18.806,6.98 18.075,6.248 12.532,11.792 6.989,6.248 6.257,6.98 11.786,12.508 6.212,18.084 6.943,18.815 12.532,13.224 18.12,18.815 18.851,18.084 13.277,12.508"></polygon>
+				</svg>
+			</button>
+		</div>
+		<div class="cp-Splash-body">
+			<div class="cp-Splash-Prose editorContent fr-view" id="editorContentDesc">
+				<!-- Content from the Froala Editor will go here. -->
+				Loading
+			</div>
+		</div>
+		<div class="cp-Splash-footer">
+			<button class="cp-Splash-Btn cp-Splash-Btn--NoShow">Do Not Show Again</button>
+			<button class="cp-Splash-Btn cp-Splash-Btn--Close">Close</button>
+		</div>
+	</div>
+</div>
+
+<script src="/Assets/Scripts/APIClient.js"></script>
+<script src="/Assets/Mystique/Shared/Scripts/Moment/Moment.min.js"></script>
+<script src="/Assets/Scripts/SplashModal/SplashModalRender.js"></script>
+<script>
+
+		$(document).ready(function () {
+			var filter = {
+				targetId: '267',
+				targetType: 1
+			}
+
+			new SplashModalRender().triggerRender(filter);
+		});
+</script>
+
+
+	
+	
+	
+	
+
+
+
+	
+
+
+
+
+
+
+    <script src="/-978663714.js" type="text/javascript"></script>
+    <!-- Fixed Nav Adjustment -->
+<script>
+  function getValueTS(elem, attr) {
+    var val = elem.css(attr);
+    if (val === undefined) return undefined;
+    var num = parseInt(val, 10);
+    if (num === NaN) return undefined;
+    return num;
+  }
+
+  function clampTS(number, min, max) {
+    return Math.min(Math.max(number, min), max);
+  }
+
+  function isPageEditingTS() {
+    return (
+      $("#doneEditing").length > 0 || // In live edit
+      typeof DesignCenter !== "undefined" // In theme manager
+    );
+  }
+
+  var bgColorRegexTS = new RegExp("rgba\((\d+), (\d+), (\d+), (\d*\.?\d*)\)");
+
+  function isTransparentTS(elem) {
+    var bg = elem.css('background-color');
+    if (typeof bg !== "string") return false;
+    if (bg === "transparent") return true;
+    if (!bg.startsWith('rgba(')) return false;
+    var matchState = bg.match(bgColorRegexTS);
+    if (!matchState || matchState.length !== 5) return false;
+    var alpha = parseFloat(matchState[4], 10);
+    if (!(alpha >= 0 && alpha < 1)) return false;
+    return true;
+  }
+
+  function iterateLeftpads(cb) {
+    var containersTS = $("[class^='siteWrap'],[class*=' siteWrap']");
+    for (var i = 0; i < containersTS.length; i++) {
+      var containerTS = containersTS[i];
+      // Skip the body container and anything with data-skip-leftpad
+      if (
+        containerTS.id !== "bodyContainerTS" &&
+        containerTS.getAttribute('data-skip-leftpad') === null
+      ) {
+        cb(containerTS);
+      }
+    }
+  }
+
+  function iterateRightpads(cb) {
+    var containersTS = $("[class^='siteWrap'],[class*=' siteWrap']");
+    for (var i = 0; i < containersTS.length; i++) {
+      var containerTS = containersTS[i];
+      // Skip the body container and anything with data-skip-rightpad
+      if (
+        containerTS.id !== "bodyContainerTS" &&
+        containerTS.getAttribute('data-skip-rightpad') === null
+      ) {
+        cb(containerTS);
+      }
+    }
+  }
+
+  var anchor = $("#divToolbars");
+  var headerContainerTS = $("#headerContainerTS");
+  var bodyContainerTS = $("#bodyContainerTS");
+
+  // Outer banner padding (push banner down)
+  var outerSizingTS = $("#bannerContainerTS");
+  // Inner banner padding (push banner content down) - Transparent header OR on attaching headers
+  var innerSizingTS = $("#bannerSizingTS");
+
+  var forceUnfixClassTS = "forceUnfixTS";
+
+  var fixedTopTS = $(".fixedTopTS");
+  var fixedBottomTS = $(".fixedBottomTS");
+  var fixedLeftTS = $(".fixedLeftTS");
+  var fixedRightTS = $(".fixedRightTS");
+
+  var initialTopTS;
+  var topAttachTS;
+  if (fixedTopTS && fixedTopTS.length === 1) {
+    initialTopTS = getValueTS(fixedTopTS, 'top');
+    var attachment = fixedTopTS.attr('data-attach');
+    if (attachment) topAttachTS = $("#" + attachment);
+    if (!topAttachTS || topAttachTS.length !== 1) topAttachTS = undefined;
+  }
+
+  function resizeAdjustmentTS() {
+    var editing = isPageEditingTS();
+
+    // Fixed top script
+    (function () {
+      if (!fixedTopTS || fixedTopTS.length !== 1 || initialTopTS === undefined) return;
+
+      if (editing) {
+        fixedTopTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedTopTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      var topPosition = fixedTopTS.css('position');
+      if (topPosition === 'fixed') {
+        if (topAttachTS) {
+          scrollAdjustmentTS();
+        } else {
+          var anchorHeight = anchor.outerHeight() - 1;
+          fixedTopTS.css('top', anchorHeight + initialTopTS);
+        }
+      } else {
+        fixedTopTS.css('top', initialTopTS);
+      }
+
+      if (topPosition === 'fixed' || topPosition === 'absolute') {
+        // Bump the banner content down
+        if (isTransparentTS(fixedTopTS)) {
+          innerSizingTS.css('padding-top',  initialTopTS + fixedTopTS.outerHeight());
+          outerSizingTS.css('padding-top', '');
+
+          try {
+            window.Pages.onResizeHandlersExecute();
+          } catch (e) {}
+        } else {
+          outerSizingTS.css('padding-top', '');
+          innerSizingTS.css('padding-top', initialTopTS + fixedTopTS.outerHeight());
+        }
+      } else {
+        innerSizingTS.css('padding-top', '');
+        outerSizingTS.css('padding-top', '');
+      }
+    })();
+
+    // Fixed bottom script
+    (function () {
+      if (!fixedBottomTS || fixedBottomTS.length === 0) return;
+
+      // If the widget has gone narrow, force unfix
+      if (editing || fixedBottomTS.outerHeight() > 200) {
+        fixedBottomTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedBottomTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedBottomTS.css('position') === 'fixed') {
+        bodyContainerTS.css('padding-bottom', fixedBottomTS.outerHeight());
+      } else {
+        bodyContainerTS.css('padding-bottom', '');
+      }
+    })();
+
+    // Fixed left script
+    (function () {
+      if (!fixedLeftTS || fixedLeftTS.length === 0) return;
+
+      if (editing) {
+        fixedLeftTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedLeftTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedLeftTS.css('position') === 'fixed') {
+        var headerHeight = headerContainerTS.outerHeight();
+        var anchorHeight = anchor.outerHeight() - 1;
+        fixedLeftTS.css('top', anchorHeight + headerHeight + 90);
+        var leftBoundingTS = fixedLeftTS[0].getBoundingClientRect();
+        iterateLeftpads(function (containerTS) {
+          var containerBoundingTS = containerTS.getBoundingClientRect();
+          if (containerBoundingTS.left <= leftBoundingTS.right) {
+            $(containerTS).css('padding-left', leftBoundingTS.width + 16);
+          } else {
+            $(containerTS).css('padding-left', '');
+          }
+        });
+      } else {
+        fixedLeftTS.css('top', '');
+        iterateLeftpads(function (containerTS) {
+          $(containerTS).css('padding-left', '');
+        });
+      }
+    })();
+
+    // Fixed right script
+    (function () {
+      if (!fixedRightTS || fixedRightTS.length === 0) return;
+
+      if (editing) {
+        fixedRightTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedRightTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedRightTS.css('position') === 'fixed') {
+        var headerHeight = headerContainerTS.outerHeight();
+        var anchorHeight = anchor.outerHeight() - 1;
+        fixedRightTS.css('top', anchorHeight + headerHeight + 90);
+        var rightBoundingTS = fixedRightTS[0].getBoundingClientRect();
+        iterateRightpads(function (containerTS) {
+          var containerBoundingTS = containerTS.getBoundingClientRect();
+          if (containerBoundingTS.right >= rightBoundingTS.left) {
+            $(containerTS).css('padding-right', rightBoundingTS.width + 16);
+          }
+        });
+      } else {
+        fixedRightTS.css('top', '');
+        iterateRightpads(function (containerTS) {
+          $(containerTS).css('padding-right', '');
+        });
+      }
+    })();
+  }
+
+  function scrollAdjustmentTS() {
+    if (!fixedTopTS || fixedTopTS.length !== 1 || !topAttachTS || topAttachTS.length !== 1) return;
+    var topPosition = fixedTopTS.css('position');
+    if (topPosition === 'fixed' || topPosition === 'absolute') {
+      var anchorBounding = anchor[0].getBoundingClientRect();
+      var attachBounding = topAttachTS[0].getBoundingClientRect();
+      var scrollTop = $(window).scrollTop();
+
+      fixedTopTS.css('top', Math.max(anchorBounding.bottom - 1, attachBounding.bottom));
+    } else {
+      fixedTopTS.css('top', initialTopTS);
+    }
+  }
+
+  function alertBar() {
+    if (($('.alertToolbar').length) && ($('#nav-open-btn').width() > 1)) {
+      var mobileHeight = $('#nav-open-btn').height();
+      fixedTopTS.css('padding-top', mobileHeight);
+    } else {
+      fixedTopTS.css('padding-top', 0);
+    }
+  }
+
+  $(window).load(function () {
+    setTimeout(function () {
+      try {
+        resizeAdjustmentTS();
+        alertBar();
+      } catch (e) {
+        console.error(e);
+      }
+    }, 350);
+
+    $(window).scroll(function () {
+      try {
+        scrollAdjustmentTS();
+      } catch (e) {
+        console.error(e);
+      }
+    });
+
+    var adjustTimeoutTS;
+    $(window).resize(function () {
+      clearTimeout(adjustTimeoutTS);
+      adjustTimeoutTS = setTimeout(function () {
+        try {
+          resizeAdjustmentTS();
+          alertBar();
+        } catch (e) {
+          console.error(e);
+        }
+      }, 350);
+    });
+
+    $.when(window.Pages.angularToolbarComplete).done(function () {
+      try {
+        resizeAdjustmentTS();
+        alertBar();
+      } catch (e) {
+        console.error(e);
+      }
+    });
+  });
+</script>
+<!-- End Fixed Nav Adjustment -->
+
+<!-- Fixed Nav Adjustment -->
+<script>
+  function getValueTS(elem, attr) {
+    const val = elem.css(attr);
+    if (val === undefined) return undefined;
+    const num = parseInt(val, 10);
+    if (num === NaN) return undefined;
+    return num;
+  }
+
+  function clampTS(number, min, max) {
+    return Math.min(Math.max(number, min), max);
+  }
+
+  function isPageEditingTS() {
+    return (
+      $("#doneEditing").length > 0 || // In live edit
+      typeof DesignCenter !== "undefined" // In theme manager
+    );
+  }
+
+  const bgColorRegexTS = /rgba((d+), (d+), (d+), (d*.?d*))/;
+  function isTransparentTS(elem) {
+    const bg = elem.css('background-color');
+    if (typeof bg !== "string" || !bg.startsWith('rgba(')) return false;
+    const matchState = bg.match(bgColorRegexTS);
+    if (!matchState || matchState.length !== 5) return false;
+    const alpha = parseFloat(matchState[4], 10);
+    if (!(alpha >= 0 && alpha < 1)) return false;
+    return true;
+  }
+
+  function iterateLeftpads(cb) {
+    const containersTS = $("[class^='siteWrap'],[class*=' siteWrap']");
+    for (let i = 0; i < containersTS.length; i++) {
+      const containerTS = containersTS[i];
+      // Skip the body container and anything with data-skip-leftpad
+      if (
+        containerTS.id !== "bodyContainerTS" &&
+        containerTS.getAttribute('data-skip-leftpad') === null
+      ) {
+        cb(containerTS);
+      }
+    }
+  }
+
+  const anchor = $("#divToolbars");
+  const anchor2 = $("#headerContainerTS")
+
+  // Outer banner padding (push banner down)
+  const outerSizingTS = $("#bannerContainerTS");
+  // Inner banner padding (push banner content down) - Transparent header OR on attaching headers
+  const innerSizingTS = $("#bannerSizingTS");
+  const bodyContainerTS = $("#bodyContainerTS");
+
+  const forceUnfixClassTS = "forceUnfixTS";
+
+  const fixedTopTS = $(".fixedTopTS");
+  const fixedBottomTS = $(".fixedBottomTS");
+  const fixedLeftTS = $(".fixedLeftTS");
+
+  var initialTopTS;
+  var topAttachTS;
+  if (fixedTopTS && fixedTopTS.length === 1) {
+    initialTopTS = getValueTS(fixedTopTS, 'top');
+    const attachment = fixedTopTS.attr('data-attach');
+    if (attachment) topAttachTS = $("#" + attachment);
+    if (!topAttachTS || topAttachTS.length !== 1) topAttachTS = undefined;
+  }
+
+  function resizeAdjustmentTS() {
+    const editing = isPageEditingTS();
+
+    // Fixed top script
+    (function () {
+      if (!fixedTopTS || fixedTopTS.length !== 1 || initialTopTS === undefined) return;
+
+      if (editing) {
+        fixedTopTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedTopTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      const topPosition = fixedTopTS.css('position');
+      if (topPosition === 'fixed') {
+        if (topAttachTS) {
+          scrollAdjustmentTS();
+        } else {
+          const anchorHeight = anchor.outerHeight() - 1;
+          fixedTopTS.css('top', anchorHeight + initialTopTS);
+        }
+      } else {
+        fixedTopTS.css('top', initialTopTS);
+      }
+
+      if (topPosition === 'fixed' || topPosition === 'absolute') {
+        // Bump the banner content down
+        if (isTransparentTS(fixedTopTS)) {
+          innerSizingTS.css('padding-top', initialTopTS + fixedTopTS.outerHeight() - 1);
+          outerSizingTS.css('padding-top', '');
+
+          try {
+            window.Pages.onResizeHandlersExecute();
+          } catch (e) { }
+        } else {
+          outerSizingTS.css('padding-top', fixedTopTS.outerHeight() - 1);
+          innerSizingTS.css('padding-top', '');
+        }
+      } else {
+        innerSizingTS.css('padding-top', '');
+        outerSizingTS.css('padding-top', '');
+      }
+    })();
+
+    // Fixed bottom script
+    (function () {
+      if (!fixedBottomTS || fixedBottomTS.length === 0) return;
+
+      // If the widget has gone narrow, force unfix
+      if (editing || fixedBottomTS.outerHeight() > 200) {
+        fixedBottomTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedBottomTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedBottomTS.css('position') === 'fixed') {
+        bodyContainerTS.css('padding-bottom', fixedBottomTS.outerHeight());
+      } else {
+        bodyContainerTS.css('padding-bottom', '');
+      }
+    })();
+
+    // Fixed left script
+    (function () {
+      if (!fixedLeftTS || fixedLeftTS.length === 0) return;
+
+      if (editing) {
+        fixedLeftTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedLeftTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedLeftTS.css('position') === 'fixed') {
+        const anchorHeight = anchor.outerHeight() - 1;
+        fixedLeftTS.css('top', anchorHeight);
+        const leftBoundingTS = fixedLeftTS[0].getBoundingClientRect();
+        iterateLeftpads(function (containerTS) {
+          const containerBoundingTS = containerTS.getBoundingClientRect();
+          if (containerBoundingTS.left <= leftBoundingTS.right) {
+            $(containerTS).css('padding-left', leftBoundingTS.width + 16);
+          }
+        });
+      } else {
+        fixedLeftTS.css('top', '');
+        iterateLeftpads(function (containerTS) {
+          $(containerTS).css('padding-left', '');
+        });
+      }
+    })();
+  }
+
+  function scrollAdjustmentTS() {
+    if (!fixedTopTS || fixedTopTS.length !== 1 || !topAttachTS || topAttachTS.length !== 1) return;
+    const topPosition = fixedTopTS.css('position');
+    if (topPosition === 'fixed' || topPosition === 'absolute') {
+      const anchorBounding = anchor[0].getBoundingClientRect();
+      const attachBounding = topAttachTS[0].getBoundingClientRect();
+      const scrollTop = $(window).scrollTop();
+
+      fixedTopTS.css('top', Math.max(anchorBounding.bottom - 1, attachBounding.bottom));
+    } else {
+      fixedTopTS.css('top', initialTopTS);
+    }
+  }
+
+  $(window).load(function () {
+    setTimeout(function () {
+      resizeAdjustmentTS();
+    }, 350);
+
+    $(window).scroll(function () {
+      scrollAdjustmentTS();
+    });
+
+    var adjustTimeoutTS;
+    $(window).resize(function () {
+      clearTimeout(adjustTimeoutTS);
+      adjustTimeoutTS = setTimeout(function () {
+        resizeAdjustmentTS();
+      }, 350);
+    });
+
+    $.when(window.Pages.angularToolbarComplete).done(function () {
+      resizeAdjustmentTS();
+    });
+  });
+</script>
+<!-- End Fixed Nav Adjustment -->
+
+
+<!-- Move banner to outer wrap -->
+<script>
+  function moveBannerToOuterWrap() {
+    if ($(".fixedBannerTS #bannerDivbanner2").length) {
+      $(".fixedBannerTS #bannerDivbanner2").appendTo("#outer-wrap");
+    } else {
+      setTimeout(function () {
+        moveBannerToOuterWrap();
+      }, 500);
+    }
+  }
+
+  moveBannerToOuterWrap();
+</script>
+
+<script type="module" data-hash="64056c31515047ee9ce3660375647e5f" id="frase-script" src=https://answers-script.frase.io/bot.js></script>
+<!----------Google Translate (Mobile Friendly)--------->
+
+<style>
+  #google-translate-container {
+    float: right;
+    padding: 3px 5px 0px 0px;
+    position: fixed; 
+    bottom: 16px; 
+    left: 96px; 
+    z-index: 5;
+  }
+@media(min-width:1200px){
+#google-translate-container{
+bottom:121px !important;
+}
+}
+@media(max-width:1695px){
+#google-translate-container{
+bottom:190px !important;
+}
+}
+@media(max-width:1200px){
+#google-translate-container{
+bottom:16px !important;
+}
+}
+  .goog-te-combo, .goog-te-banner *, .goog-te-ftab *, .goog-te-menu *, .goog-te-menu2 *, .goog-te-balloon * {
+    font-family: arial;
+    font-size: 10pt;
+    background-image: url("https://www.gstatic.com/images/branding/product/2x/translate_24dp.png");
+    background-position: 5px 5px;
+    background-size: 18px;
+    background-repeat: no-repeat;
+    text-indent: 16px;
+    background-color: #fff;
+    color: #000 !important;
+  }
+  
+  .goog-logo-link {
+    display: none !important;
+  }
+  
+  .goog-te-gadget {
+    color: transparent !important;
+  }
+  
+  .goog-te-gadget .goog-te-combo {
+    margin: 2px 0 !important;
+    border-radius: 15px !important;
+    }
+  
+  .goog-te-combo{
+    border: 1px solid !important;
+    border-color: #bcc9d7 #96a3b1 #96a3b1 #bcc9d7 !important;
+    border-radius: 50px !important;
+    height:31px !important;
+    padding: 0 1px 0 .25rem !important;
+                width: 156px;
+  }
+
+  #launcher-wrapper {
+    bottom: 50px !important;
+  }
+
+</style>
+
+<div id="google-translate-container">
+  <div id="google_translate_element">
+  </div>
+</div>
+
+<script>
+
+  function googleTranslateElementInit() {
+    var el = document.getElementById("google_translate_element");
+    if (el && el.innerHTML.trim() !== "") {
+        return;
+    }
+
+    new google.translate.TranslateElement({ pageLanguage: "en" }, "google_translate_element");
+    // begin accessibility compliance
+    $('img.goog-te-gadget-icon').attr('alt','Google Translate');
+    $('div#goog-gt-tt div.logo img').attr('alt','translate');
+    $('div#goog-gt-tt .original-text').css('text-align','left');
+    $('.goog-te-gadget-simple .goog-te-menu-value span').css('color','#000000');
+    $('.goog-te-combo').attr('aria-label','google translate languages');
+    $('svg.goog-te-spinner').attr('title','Google Translate Spinner');
+    $('.goog-te-gadget-simple .goog-te-menu-value span').css('color','#000000');
+  }
+
+  $(function() {
+    $.getScript("//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit");
+  });
+
+</script>
+
+<!--------------End Google Translate-----------------><!-- AudioEye --> <script type="text/javascript">!function(){var b=function(){window.__AudioEyeSiteHash="989b56530c235be494e130ce7e299bfd";var a=document.createElement("script");a.src="https://wsmcdn.audioeye.com/aem.js";a.type="text/javascript";a.setAttribute("async","");document.getElementsByTagName("body")[0].appendChild(a)};"complete"!==document.readyState?window.addEventListener?window.addEventListener("load",b):window.attachEvent&&window.attachEvent("onload",b):b()}();</script> <!-- End AudioEye -->
+
+
+    <script type="text/javascript">
+        $(function () {
+            document.cookie = "responsiveGhost=0; path=/";
+        });
+        $(window).on("load", function () {
+            $('body').addClass('doneLoading').removeClass('hideContent');
+
+            if ($('#404Content').length > 0)
+                $('div#bodyWrapper').css('padding', '0px');
+        });
+    </script>
+
+    <noscript>
+        <style>
+            body.hideContent {
+                opacity: 1 !important;
+            }
+        </style>
+    </noscript>
+
+        
+<div style="display: none;">
+	<svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+
+		<symbol id="iconArrow--left" viewbox="0 0 25 25">
+			<title>Arrow Left</title>
+			<polygon style="fill:currentcolor" points="18.044,25 19.498,23.545 8.409,12.454 19.408,1.455 17.954,0 5.502,12.452"></polygon>
+		</symbol>
+
+		<symbol id="iconArrow--right" viewbox="0 0 25 25">
+			<title>Arrow Right</title>
+			<polygon style="fill:currentcolor" points="6.957,0 5.502,1.455 16.591,12.546 5.592,23.545 7.047,25 19.498,12.548"></polygon>
+		</symbol>
+
+	</svg>
+</div>
+    <script type="text/javascript">loadCSS('//fonts.googleapis.com/css?family=Figtree:300,300italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic,italic,regular|Raleway:100,100italic,200,200italic,300,300italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic,italic,regular|');</script>
+    
+
+    <div class="hidden activeWidgetSkinComponentsOnPageJson">[]</div>
+        <div style="display: none;">
+            <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                <symbol id="iconSlideshowArrowLeft" viewBox="0 0 22.68 40">
+                    <title>Slideshow Left Arrow</title>
+                    <g>
+                        <path style="fill:currentcolor;" d="M20,40a2.67,2.67,0,0,1-1.9-.79L.79,21.9a2.68,2.68,0,0,1,0-3.79L18.1.79a2.68,2.68,0,1,1,3.79,3.79L6.47,20,21.89,35.42A2.68,2.68,0,0,1,20,40Z"></path>
+                    </g>
+                </symbol>
+                <symbol id="iconSlideshowArrowRight" viewBox="0 0 22.68 40">
+                    <title>Slideshow Right Arrow</title>
+                    <g>
+                        <path style="fill:currentcolor;" d="M2.68,0a2.67,2.67,0,0,1,1.9.79L21.89,18.1a2.68,2.68,0,0,1,0,3.79L4.58,39.21A2.68,2.68,0,0,1,.79,35.42L16.21,20,.79,4.58A2.68,2.68,0,0,1,2.68,0Z"></path>
+                    </g>
+                </symbol>
+            </svg>
+        </div>
+    
+	
+
+    <div id="root-picker-outlet"></div>
+</body>
+</html>

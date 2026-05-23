@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Audit transient outputs — regenerated each run, not worth versioning
+BayArea_POS_Ordinance_Database_Files/_download_results.tsv
+BayArea_POS_Ordinance_Database_Files/_retry_results.tsv
+BayArea_POS_Ordinance_Database_Files/_download_errors.log
+BayArea_POS_Ordinance_Database_Files/_retry_errors.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
